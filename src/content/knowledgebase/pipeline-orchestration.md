@@ -34,7 +34,7 @@ Two changes shape the 2026 picture. Airflow 3.0 shipped in April 2025 with asset
 
 A nightly orders pipeline: an ingestion job lands the day's orders in `bronze.orders`; dbt builds `silver.orders` and `gold.daily_revenue` on a WAP branch; a quality check confirms no null order IDs and revenue within expected bounds; the branch is published; a maintenance task compacts small files in `bronze.orders`. In Dagster each table is an asset; in Airflow each step is a task that emits an asset event; in Prefect it is one flow with five tasks. All three can drive the same engines.
 
-For the full comparison, read [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](/blog/orchestration-in-2026/) and [Scheduling and Workflow Orchestration](/blog/2025-05-intro-to-data-engineering-concepts-12/). Tool pages: [Apache Airflow](/knowledgebase/apache-airflow/), [Dagster](/knowledgebase/dagster/), [Prefect](/knowledgebase/prefect/).
+For the full comparison, read [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](https://iceberglakehouse.com/posts/orchestration-in-2026/) and [Scheduling and Workflow Orchestration](https://iceberglakehouse.com/posts/2025-05-intro-to-data-engineering-concepts-12/). Tool pages: [Apache Airflow](/knowledgebase/apache-airflow/), [Dagster](/knowledgebase/dagster/), [Prefect](/knowledgebase/prefect/).
 
 ## Frequently Asked Questions
 

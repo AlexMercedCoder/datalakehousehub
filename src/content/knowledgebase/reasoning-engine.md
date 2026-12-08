@@ -36,7 +36,7 @@ For [agentic analytics](/knowledgebase/agentic-analytics/), the reasoning engine
 
 A reasoning engine is only as good as the facts it reasons over. It does not know your schema, your join paths, or how your company defines churn. A [semantic layer](/knowledgebase/semantic-layer/) with documented metrics, catalog descriptions, and lineage gives it that context, and access controls in the catalog limit what its queries can reach. Separating reasoning from data access also means you can swap models without changing the data platform.
 
-The Hub explores this design in [Anatomy of an Agentic Analytics System](/blog/anatomy-agentic-analytics-system/) and [Context Engineering for Data Agents](/blog/context-engineering-for-data-agents/).
+The Hub explores this design in [Anatomy of an Agentic Analytics System](/blog/anatomy-agentic-analytics-system/) and [Context Engineering for Data Agents](https://iceberglakehouse.com/posts/context-engineering-for-data-agents/).
 
 ## Summary
 

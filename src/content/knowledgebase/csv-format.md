@@ -32,7 +32,7 @@ CSV parsing is brittle. If an address field holds `123 Main St, Apartment 4B`, t
 3. **Write it to an Iceberg table**, for example with Spark's `df.writeTo("catalog.db.orders").append()` or with PyIceberg's `table.append(arrow_table)`, which produces Parquet data files and an atomic commit.
 4. **Quarantine bad rows** instead of failing the whole load, and keep a count so data quality checks can flag sudden spikes.
 
-Query engines such as Dremio, Trino, Spark, and DuckDB can also query CSV files in place for quick exploration, which is useful before you decide on a schema. For a small-footprint version of this pipeline, see [Building Lightweight Serverless Ingestion to Apache Iceberg with PyIceberg and DuckDB](/blog/serverless-iceberg-ingestion-pyiceberg-duckdb/). For managed options that handle file sources, see [The Lakehouse Ingestion Tool Landscape](/blog/lakehouse-ingestion-tools/), and for related text formats see [JSON](/knowledgebase/json-format/).
+Query engines such as Dremio, Trino, Spark, and DuckDB can also query CSV files in place for quick exploration, which is useful before you decide on a schema. For a small-footprint version of this pipeline, see [Building Lightweight Serverless Ingestion to Apache Iceberg with PyIceberg and DuckDB](https://iceberglakehouse.com/posts/serverless-iceberg-ingestion-pyiceberg-duckdb/). For managed options that handle file sources, see [The Lakehouse Ingestion Tool Landscape](https://iceberglakehouse.com/posts/lakehouse-ingestion-tools/), and for related text formats see [JSON](/knowledgebase/json-format/).
 
 ## Summary
 

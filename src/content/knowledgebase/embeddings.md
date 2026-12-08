@@ -39,7 +39,7 @@ Embeddings are central to [retrieval-augmented generation](/knowledgebase/retrie
 - **Governance.** The access rules on the source tables should carry over to the vectors and their text, or a semantic search can surface content a user is not allowed to read.
 - **Freshness.** Iceberg snapshots and change data make it possible to re-embed only the rows that changed.
 
-The Hub post on [vector search over Iceberg tables](/blog/vector-search-over-iceberg-tables/) walks through these patterns, and the [vector embeddings](/knowledgebase/vector-embeddings/) entry covers the math behind them.
+The Hub post on [vector search over Iceberg tables](https://iceberglakehouse.com/posts/vector-search-over-iceberg-tables/) walks through these patterns, and the [vector embeddings](/knowledgebase/vector-embeddings/) entry covers the math behind them.
 
 ## Summary
 

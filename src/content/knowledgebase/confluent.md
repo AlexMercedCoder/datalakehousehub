@@ -25,7 +25,7 @@ The lakehouse-relevant product is **Tableflow**, a Confluent Cloud feature that 
 
 All four produce the same thing at the end: Iceberg snapshots that any engine can read. The choice depends on whether you need transformation before landing, which Kafka distribution you run, and who you want operating the pipeline. Whichever path you choose, frequent small commits create small files, so plan for [compaction](/knowledgebase/data-compaction/).
 
-To go deeper, read [Kafka Connect to Iceberg: How the Commit Actually Works](/blog/kafka-connect-iceberg-commits/), [The State of Streaming to Apache Iceberg in July 2026](/blog/streaming-to-iceberg-july-2026/), and [Kafka 4.0 Changes Streaming Platform Operations](/blog/2026-05-kafka-streaming-operations/).
+To go deeper, read [Kafka Connect to Iceberg: How the Commit Actually Works](https://iceberglakehouse.com/posts/kafka-connect-iceberg-commits/), [The State of Streaming to Apache Iceberg in July 2026](https://iceberglakehouse.com/posts/streaming-to-iceberg-july-2026/), and [Kafka 4.0 Changes Streaming Platform Operations](/blog/2026-05-kafka-streaming-operations/).
 
 ## Frequently Asked Questions
 

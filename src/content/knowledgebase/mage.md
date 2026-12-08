@@ -30,7 +30,7 @@ Like other orchestrators, Mage often triggers heavy work in other systems. In a 
 | Commercial offering | Mage Pro | Several managed services (Astronomer, AWS MWAA, Google Cloud Composer) | Dagster+ | Prefect Cloud |
 | Watch out for | Smaller community and ecosystem; recent product focus is on Mage Pro | Operational overhead at scale | Learning the asset model | Self-hosting the server for production |
 
-A practical way to choose: if your team already runs Airflow well, Mage rarely justifies a migration. If you are starting fresh with a small team that writes a lot of Python and SQL interactively, Mage or Dagster can be quicker to adopt. For a broader comparison, see [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](/blog/orchestration-in-2026/) and [Introduction to Data Engineering Concepts: Scheduling and Workflow Orchestration](/blog/2025-05-intro-to-data-engineering-concepts-12/).
+A practical way to choose: if your team already runs Airflow well, Mage rarely justifies a migration. If you are starting fresh with a small team that writes a lot of Python and SQL interactively, Mage or Dagster can be quicker to adopt. For a broader comparison, see [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](https://iceberglakehouse.com/posts/orchestration-in-2026/) and [Introduction to Data Engineering Concepts: Scheduling and Workflow Orchestration](https://iceberglakehouse.com/posts/2025-05-intro-to-data-engineering-concepts-12/).
 
 ## Frequently Asked Questions
 

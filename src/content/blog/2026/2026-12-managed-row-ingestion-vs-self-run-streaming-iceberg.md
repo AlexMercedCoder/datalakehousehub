@@ -296,6 +296,8 @@ For the mechanics behind these choices, see how [Kafka Connect commits to Iceber
 
 **Sources:** [AWS announcement, Nov 29, 2026](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/) · [PutRows user guide](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-putrows.html) · [PutRows setup and considerations](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-putrows-setting-up.html)
 
+This page covers event streams, which are append-heavy and schema-light. For OLTP database changes, where updates and deletes dominate and the source schema moves under you, see [managed database-to-Iceberg replication vs self-run CDC](https://datalakehousehub.com/blog/managed-database-replication-vs-self-run-cdc-iceberg/).
+
 ## Keep Going
 
 If this piece was useful, I have written a lot more on building and running Iceberg lakehouses. *Architecting an Apache Iceberg Lakehouse* (Manning) walks through ingestion, catalogs, and table maintenance as one connected design. You can find every book I have written, across lakehouse architecture, Apache Iceberg, Apache Polaris, and AI, at [books.alexmerced.com](https://books.alexmerced.com).

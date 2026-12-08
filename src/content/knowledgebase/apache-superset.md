@@ -43,7 +43,7 @@ Superset does not read [Apache Iceberg](/knowledgebase/apache-iceberg/) files di
 
 Compared with other BI tools: [Metabase](/knowledgebase/metabase/) is simpler to set up for non-technical teams, [Looker](/knowledgebase/looker/) centers on its LookML modeling layer, and [Tableau](/knowledgebase/tableau/) and [Power BI](/knowledgebase/power-bi/) are commercial with richer desktop authoring. Superset's strengths are its open license, SQL Lab, and the breadth of databases it can query.
 
-For more on keeping metrics consistent across BI tools, read [Headless BI: How a Universal Semantic Layer Replaces Tool-Specific Models](/blog/2026-02-semantic-layer-08-headless-bi/) and [How Apache Ossie Is Deciding What Agents and BI Tools Can Ask a Semantic Layer](/blog/ossie-semantic-query-interface-agents/).
+For more on keeping metrics consistent across BI tools, read [Headless BI: How a Universal Semantic Layer Replaces Tool-Specific Models](/blog/2026-02-semantic-layer-08-headless-bi/) and [How Apache Ossie Is Deciding What Agents and BI Tools Can Ask a Semantic Layer](https://iceberglakehouse.com/posts/ossie-semantic-query-interface-agents/).
 
 ## Summary of Technical Value
 

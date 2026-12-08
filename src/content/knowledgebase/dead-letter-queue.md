@@ -48,7 +48,7 @@ In a lakehouse, the same idea applies at two levels.
 
 A quarantine table is often more practical than a DLQ topic for analytics teams, because bad rows can be counted, grouped by error, and fixed with the same SQL engines used for the rest of the lakehouse. The DLQ topic still matters upstream, where a record that cannot even be deserialized never reaches a table.
 
-For related patterns, see [Kafka Connect to Iceberg: How the Commit Actually Works](/blog/kafka-connect-iceberg-commits/), [Write-Audit-Publish with Apache Iceberg Branches](/blog/write-audit-publish-iceberg-branches/), and [Anomaly Quarantine on Apache Iceberg](/blog/goal-directed-data-quality-agents-iceberg/).
+For related patterns, see [Kafka Connect to Iceberg: How the Commit Actually Works](https://iceberglakehouse.com/posts/kafka-connect-iceberg-commits/), [Write-Audit-Publish with Apache Iceberg Branches](https://iceberglakehouse.com/posts/write-audit-publish-iceberg-branches/), and [Anomaly Quarantine on Apache Iceberg](https://iceberglakehouse.com/posts/goal-directed-data-quality-agents-iceberg/).
 
 ## Summary
 

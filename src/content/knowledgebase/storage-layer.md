@@ -38,8 +38,8 @@ Governance starts here as well. Bucket policies, encryption at rest, and access 
 
 ## Related Reading
 
-* [Block vs. Object Storage: A Deep Dive Into the Foundation of Modern Data](/blog/block-vs-object-storage-deep-dive/)
-* [Decoupling Storage and Compute in Apache Iceberg](/blog/iceberg-storage-compute-decoupling/)
+* [Block vs. Object Storage: A Deep Dive Into the Foundation of Modern Data](https://iceberglakehouse.com/posts/block-vs-object-storage-deep-dive/)
+* [Decoupling Storage and Compute in Apache Iceberg](https://iceberglakehouse.com/posts/iceberg-storage-compute-decoupling/)
 * [Storage abstraction](/knowledgebase/storage-abstraction/)
 
 ## Learn More

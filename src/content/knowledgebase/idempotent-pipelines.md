@@ -33,7 +33,7 @@ Open table formats make these patterns practical on object storage. Every write 
 
 In a [medallion architecture](/knowledgebase/medallion-architecture/), Bronze tables often accept appends for auditability, while Silver and Gold transformations are written as keyed merges or partition overwrites so they can be rebuilt from Bronze at any time. [Write-audit-publish](/knowledgebase/write-audit-publish/) adds another layer: writes land on a branch, get validated, then publish in one step, so a rerun never exposes bad data to engines such as Dremio, Trino, or Spark reading the main branch.
 
-For a deeper walkthrough, read [Idempotent Pipelines: Build Once, Run Safely Forever](/blog/2026-02-de-best-practices-04-idempotent-pipelines/) and [Designing Idempotent Pipelines in the Agentic Lakehouse](/blog/idempotent-pipelines-agentic-lakehouse-double-write-anomalies/), which covers double writes when AI agents retry.
+For a deeper walkthrough, read [Idempotent Pipelines: Build Once, Run Safely Forever](/blog/2026-02-de-best-practices-04-idempotent-pipelines/) and [Designing Idempotent Pipelines in the Agentic Lakehouse](https://iceberglakehouse.com/posts/idempotent-pipelines-agentic-lakehouse-double-write-anomalies/), which covers double writes when AI agents retry.
 
 ## Summary
 

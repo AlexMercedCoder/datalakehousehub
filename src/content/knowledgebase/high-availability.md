@@ -43,7 +43,7 @@ A lakehouse has several layers, and each has its own failure modes. Availability
 | Query engines (Dremio, Trino, Spark) | Coordinator or executor nodes | Executor failures retry tasks; check whether your engine supports coordinator failover |
 | Streaming ingestion (Kafka, Flink) | Brokers, jobs | Replicated topics; Flink checkpoints so a restarted job resumes without duplicating Iceberg commits |
 
-The catalog deserves the most attention. Every Iceberg read and commit goes through it, so a catalog outage stops queries even when storage is healthy. For cross-region designs, see [Disaster Recovery for Iceberg Tables](/blog/disaster-recovery-for-iceberg-tables/) and [Governing Iceberg Tables Across Regions](/blog/multi-region-catalog-federation/).
+The catalog deserves the most attention. Every Iceberg read and commit goes through it, so a catalog outage stops queries even when storage is healthy. For cross-region designs, see [Disaster Recovery for Iceberg Tables](https://iceberglakehouse.com/posts/disaster-recovery-for-iceberg-tables/) and [Governing Iceberg Tables Across Regions](https://iceberglakehouse.com/posts/multi-region-catalog-federation/).
 
 ## Summary
 

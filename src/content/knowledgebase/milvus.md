@@ -54,7 +54,7 @@ Embeddings do not have to live only in a vector database. Many teams keep the so
 | Freshness | Streaming inserts | Snapshot commits |
 | Operations | A separate cluster to run (or Zilliz Cloud) | No extra system |
 
-A common pattern: Spark or Dremio builds a governed chunk-and-embedding table in Iceberg (see [chunking](/knowledgebase/chunking/)), and a job loads that table into Milvus for low-latency serving. If Milvus is lost or the embedding model changes, the index is rebuilt from the table. For deeper discussion, read [Vector Search Directly Over Iceberg Tables, and When You Still Need a Vector Database](/blog/vector-search-over-iceberg-tables/) and [Choosing Vector Stores for Retrieval Workloads](/blog/2026-05-vector-stores-retrieval/).
+A common pattern: Spark or Dremio builds a governed chunk-and-embedding table in Iceberg (see [chunking](/knowledgebase/chunking/)), and a job loads that table into Milvus for low-latency serving. If Milvus is lost or the embedding model changes, the index is rebuilt from the table. For deeper discussion, read [Vector Search Directly Over Iceberg Tables, and When You Still Need a Vector Database](https://iceberglakehouse.com/posts/vector-search-over-iceberg-tables/) and [Choosing Vector Stores for Retrieval Workloads](/blog/2026-05-vector-stores-retrieval/).
 
 At inference time, agent and RAG frameworks such as LangChain or LlamaIndex query Milvus to retrieve passages that ground the model's answer. Good retrieval reduces hallucinations; it does not eliminate them.
 

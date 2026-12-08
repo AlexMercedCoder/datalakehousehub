@@ -25,7 +25,7 @@ An [Apache Iceberg](/knowledgebase/apache-iceberg/) lakehouse has a technical ca
 
 The practical split: the technical catalog and the query engine enforce access (roles, [row-level security](/knowledgebase/row-level-security/), [column masking](/knowledgebase/column-level-security/)); Collibra records why a policy exists, who approved it, and which business terms and regulations it relates to. When a steward classifies a column as sensitive in Collibra, that decision should be pushed down to the catalog or engine that actually enforces it, either through an integration or through automation.
 
-For a broader comparison, read [Metadata Platforms in 2026](/blog/metadata-platforms-in-2026/) and [The Death of the Data Swamp: Establishing Governance in Your 2026 Data Lakehouse](/blog/data-governance-lakehouse-2026/).
+For a broader comparison, read [Metadata Platforms in 2026](https://iceberglakehouse.com/posts/metadata-platforms-in-2026/) and [The Death of the Data Swamp: Establishing Governance in Your 2026 Data Lakehouse](/blog/data-governance-lakehouse-2026/).
 
 ## Frequently Asked Questions
 

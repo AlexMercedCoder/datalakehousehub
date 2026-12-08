@@ -55,7 +55,7 @@ Right-to-erasure requests under laws like [GDPR](/knowledgebase/gdpr/) and [CCPA
 | Remove orphan files | Cleans up any unreferenced files left behind |
 | Check branches and tags | Snapshots retained by a branch or tag are not expired until those references are removed |
 
-A deletion is complete only after these steps run, so erasure requests need a defined maintenance schedule and a retention policy short enough to meet the legal deadline. For how teams automate these policies, read [Governance-as-Code for the Lakehouse](/blog/governance-as-code-lakehouse-rest-catalog/) and [Securing Apache Iceberg Tables with Fine-Grained Row and Column Level Access Control](/blog/iceberg-row-column-access-control/).
+A deletion is complete only after these steps run, so erasure requests need a defined maintenance schedule and a retention policy short enough to meet the legal deadline. For how teams automate these policies, read [Governance-as-Code for the Lakehouse](https://iceberglakehouse.com/posts/governance-as-code-lakehouse-rest-catalog/) and [Securing Apache Iceberg Tables with Fine-Grained Row and Column Level Access Control](https://iceberglakehouse.com/posts/iceberg-row-column-access-control/).
 
 ## Summary of Technical Value
 

@@ -41,7 +41,7 @@ Traditional MDM ran on dedicated hub products. A [data lakehouse](/knowledgebase
 2. **Silver:** standardized names, addresses, and phone numbers; a match table assigns a shared `master_customer_id` to linked records, computed with Spark, dbt, or a dedicated matching tool.
 3. **Gold:** a `dim_customer` table applies survivorship rules and keeps history as a [Type 2 slowly changing dimension](/knowledgebase/type-2-scd/).
 
-Iceberg adds useful audit features: snapshots and time travel show what the golden record looked like when a report ran, and catalog-level access controls govern who can see sensitive attributes. MDM still depends on people: [data stewards](/knowledgebase/data-stewardship/) own the match rules and resolve exceptions. For modeling background, read [Data Modeling: Entities and Events](/blog/2024-10-data-modeling-events-entities/) and [Slowly Changing Dimensions](/blog/2026-02-data-modeling-06-slowly-changing-dimensions/).
+Iceberg adds useful audit features: snapshots and time travel show what the golden record looked like when a report ran, and catalog-level access controls govern who can see sensitive attributes. MDM still depends on people: [data stewards](/knowledgebase/data-stewardship/) own the match rules and resolve exceptions. For modeling background, read [Data Modeling: Entities and Events](https://iceberglakehouse.com/posts/2024-10-data-modeling-events-entities/) and [Slowly Changing Dimensions](/blog/2026-02-data-modeling-06-slowly-changing-dimensions/).
 
 ## Summary
 

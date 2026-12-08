@@ -45,7 +45,7 @@ Cron runs on one host. If that machine is down at 2:00 AM, the job does not run,
 
 Cron syntax outlived cron's limitations. Airflow accepts cron expressions for a DAG's `schedule`, Dagster schedules take a `cron_schedule`, and Prefect, [Mage](/knowledgebase/mage/), and Kubernetes CronJobs use the same five-field format. Learning cron expressions is still useful even if you never edit a crontab.
 
-For more, see [Introduction to Data Engineering Concepts: Scheduling and Workflow Orchestration](/blog/2025-05-intro-to-data-engineering-concepts-12/), [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](/blog/orchestration-in-2026/), and [Designing the Ideal Cadence for Compaction and Snapshot Expiration](/blog/iceberg-optimization-cadence/).
+For more, see [Introduction to Data Engineering Concepts: Scheduling and Workflow Orchestration](https://iceberglakehouse.com/posts/2025-05-intro-to-data-engineering-concepts-12/), [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](https://iceberglakehouse.com/posts/orchestration-in-2026/), and [Designing the Ideal Cadence for Compaction and Snapshot Expiration](https://iceberglakehouse.com/posts/iceberg-optimization-cadence/).
 
 ## Summary
 

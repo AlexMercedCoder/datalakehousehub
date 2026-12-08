@@ -51,7 +51,7 @@ Properties apply to files written after the change; rewrite data files with comp
 | Bloom filters | Equality and `IN` lookups on high-cardinality columns | Range filters, low-cardinality columns |
 | Parquet page index | Skipping pages inside a row group on sorted data | Unsorted columns |
 
-Good candidates are columns used in point lookups that cannot be sorted for every query, such as `user_id`, `device_id`, `email`, or `transaction_id`. Each filter adds bytes to every file and some write cost, so add them only where queries filter by equality on those columns. Engine support for reading Parquet Bloom filters varies, so check that your engine uses them before relying on them. For more on file-level pruning, read [Parquet Page Indexes and the Last Mile of Pruning in Apache Iceberg](/blog/parquet-page-index-pruning-iceberg/), [All About Parquet Part 07: Metadata in Parquet](/blog/2024-10-all-about-parquet-part-07/), and [What is Apache Parquet?](/blog/2026-04-apache-parquet/).
+Good candidates are columns used in point lookups that cannot be sorted for every query, such as `user_id`, `device_id`, `email`, or `transaction_id`. Each filter adds bytes to every file and some write cost, so add them only where queries filter by equality on those columns. Engine support for reading Parquet Bloom filters varies, so check that your engine uses them before relying on them. For more on file-level pruning, read [Parquet Page Indexes and the Last Mile of Pruning in Apache Iceberg](https://iceberglakehouse.com/posts/parquet-page-index-pruning-iceberg/), [All About Parquet Part 07: Metadata in Parquet](https://iceberglakehouse.com/posts/2024-10-all-about-parquet-part-07/), and [What is Apache Parquet?](/blog/2026-04-apache-parquet/).
 
 ## Summary
 

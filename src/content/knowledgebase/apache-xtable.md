@@ -39,7 +39,7 @@ Check these before you design around XTable:
 | Catalog | You register the output in your catalog | Often paired with Unity Catalog | Any Iceberg REST catalog, such as [Apache Polaris](/knowledgebase/apache-polaris/) |
 | Best fit | Mixed estates during migration | Databricks shops exposing Delta to Iceberg readers | New lakehouse builds |
 
-Translation is a bridge. If most of your engines read Iceberg, writing Iceberg directly through a shared catalog removes the sync step and its lag. For a deeper comparison, read [When to use Apache XTable or Delta Lake UniForm](/blog/2025-01-xtable-or-uniform/) and [Lakehouse Table Formats in 2026](/blog/table-formats-2026-breakdown/).
+Translation is a bridge. If most of your engines read Iceberg, writing Iceberg directly through a shared catalog removes the sync step and its lag. For a deeper comparison, read [When to use Apache XTable or Delta Lake UniForm](https://iceberglakehouse.com/posts/2025-01-xtable-or-uniform/) and [Lakehouse Table Formats in 2026](https://iceberglakehouse.com/posts/table-formats-2026-breakdown/).
 
 ## Example Use
 

@@ -41,8 +41,8 @@ Because RLE output is still a structured byte stream, Parquet usually applies a 
 
 ## Related Reading
 
-* [All About Parquet Part 06: Encoding in Parquet](/blog/2024-10-all-about-parquet-part-06/)
-* [FSST and ALP: The Two Encodings Fixing Parquet's Weakest Compression Cases](/blog/fsst-alp-parquet-encodings/)
+* [All About Parquet Part 06: Encoding in Parquet](https://iceberglakehouse.com/posts/2024-10-all-about-parquet-part-06/)
+* [FSST and ALP: The Two Encodings Fixing Parquet's Weakest Compression Cases](https://iceberglakehouse.com/posts/fsst-alp-parquet-encodings/)
 * [Columnar format](/knowledgebase/columnar-format/)
 
 ## Learn More

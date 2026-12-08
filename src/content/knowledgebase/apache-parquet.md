@@ -49,7 +49,7 @@ Parquet and Iceberg are often mentioned together but solve different problems.
 
 In practice, an Iceberg table is a catalog pointer to metadata, which lists manifests, which list Parquet data files. Iceberg prunes at the file level and Parquet prunes inside each file. Iceberg also supports ORC and Avro data files, but Parquet is the default and the most widely supported choice across engines. Delta Lake and Apache Hudi also store their data in Parquet.
 
-To go deeper, see [What is Apache Parquet? Columns, Encoding, and Performance](/blog/2026-04-apache-parquet/), [Parquet Page Indexes and the Last Mile of Pruning in Apache Iceberg](/blog/parquet-page-index-pruning-iceberg/), and [The State of Apache Parquet in 2026](/blog/state-of-apache-parquet-2026/).
+To go deeper, see [What is Apache Parquet? Columns, Encoding, and Performance](/blog/2026-04-apache-parquet/), [Parquet Page Indexes and the Last Mile of Pruning in Apache Iceberg](https://iceberglakehouse.com/posts/parquet-page-index-pruning-iceberg/), and [The State of Apache Parquet in 2026](https://iceberglakehouse.com/posts/state-of-apache-parquet-2026/).
 
 ## Summary
 

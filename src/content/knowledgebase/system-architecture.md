@@ -43,7 +43,7 @@ The architectural principles above show up directly:
 - **The catalog is the coordination point.** It must be highly available, because every commit and most queries depend on it. Treat it like a production database.
 - **Security is enforced at the catalog and semantic layers,** so policies apply no matter which engine runs the query.
 
-For deeper walkthroughs, see [Assembling the Apache Lakehouse: The Modular Architecture](/blog/2026-04-assembling-apache-lakehouse/), [Data Lakehouse Architecture Explained](/blog/2025-05-intro-to-data-engineering-concepts-16/), and [Five-Layer Agentic Lakehouse Architecture](/blog/five-layer-agentic-lakehouse-architecture-enterprise-pattern/).
+For deeper walkthroughs, see [Assembling the Apache Lakehouse: The Modular Architecture](/blog/2026-04-assembling-apache-lakehouse/), [Data Lakehouse Architecture Explained](https://iceberglakehouse.com/posts/2025-05-intro-to-data-engineering-concepts-16/), and [Five-Layer Agentic Lakehouse Architecture](https://iceberglakehouse.com/posts/five-layer-agentic-lakehouse-architecture-enterprise-pattern/).
 
 ## Summary
 

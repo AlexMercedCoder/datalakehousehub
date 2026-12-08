@@ -36,7 +36,7 @@ The Relational JDBC backend stopped creating its own database schema during boot
 
 Semantic models gained dedicated privileges for listing, creating, reading, updating, and dropping, grantable at model, namespace, or catalog scope. The Python CLI gained `--no-sts` and `--no-kms` on `catalogs update`, a `gcp` authentication type for federating BigLake catalogs, and a `--storage-name` option that references a server-side storage configuration. The release also fixed CVE-2026-97395.
 
-For the full picture of running Polaris in production, including backups, realm bootstrap, and token signing across replicas, see [Running Apache Polaris in Production](https://datalakehousehub.com/blog/apache-polaris-in-production/). This article stays focused on what 1.9.0 changes.
+For the full picture of running Polaris in production, including backups, realm bootstrap, and token signing across replicas, see [Running Apache Polaris in Production](https://iceberglakehouse.com/posts/apache-polaris-in-production/). This article stays focused on what 1.9.0 changes.
 
 ## Why the Persistence Backend Decides So Much
 
@@ -123,7 +123,7 @@ Polaris already works with R2 today as an S3-compatible endpoint. What it cannot
 
 When an engine loads a table, it can send the `X-Iceberg-Access-Delegation: vended-credentials` header. Polaris checks the principal's privileges on the table, then generates storage credentials scoped to that table's location. On AWS, Polaris calls the Security Token Service (STS) `AssumeRole` operation with a session policy that limits access to the table's prefixes, and with read-only or read-write permissions to match the request. The engine receives an access key, secret, and session token that work only for that table and only for a short time.
 
-This design keeps long-lived storage keys out of engines entirely. Revoking a user's catalog privileges revokes their storage access at the next credential refresh. Auditing happens in one place. For a deeper walkthrough of the cross-cloud vending model, see [Cross-Cloud Credential Vending in Apache Polaris](https://datalakehousehub.com/blog/polaris-cross-cloud-credential-vending/).
+This design keeps long-lived storage keys out of engines entirely. Revoking a user's catalog privileges revokes their storage access at the next credential refresh. Auditing happens in one place. For a deeper walkthrough of the cross-cloud vending model, see [Cross-Cloud Credential Vending in Apache Polaris](https://iceberglakehouse.com/posts/polaris-cross-cloud-credential-vending/).
 
 ### Why R2 did not fit
 
@@ -297,7 +297,7 @@ The metastore is where availability gets decided. With Relational JDBC on Postgr
 
 Storage is the third layer. Iceberg tables in R2 live in Cloudflare's network, tables in S3 live in an AWS region, and tables in Azure live in an Azure region. The catalog stores pointers to metadata files. If a storage region goes down, the catalog stays up but the tables in that region stop being readable.
 
-That leads to a simple design rule. Put the catalog's metastore and server replicas where your writers are, since writers need the catalog for every commit. Let readers in other clouds reach the catalog over private connectivity, and let R2 absorb the read-heavy, cross-cloud traffic where egress fees hurt. For keeping catalog and storage traffic off the public internet, see [Keeping Lakehouse Traffic Off the Public Internet With Apache Polaris](https://datalakehousehub.com/blog/polaris-private-networking-lakehouse/).
+That leads to a simple design rule. Put the catalog's metastore and server replicas where your writers are, since writers need the catalog for every commit. Let readers in other clouds reach the catalog over private connectivity, and let R2 absorb the read-heavy, cross-cloud traffic where egress fees hurt. For keeping catalog and storage traffic off the public internet, see [Keeping Lakehouse Traffic Off the Public Internet With Apache Polaris](https://iceberglakehouse.com/posts/polaris-private-networking-lakehouse/).
 
 What 1.9.0 changes in this picture is narrow and useful. DynamoDB removes the database you had to operate in an AWS-centered deployment. R2 vending removes the static keys you had to distribute to every reader of R2 tables. Neither makes a single catalog magically active in several regions at once. That remains an architecture decision you make with your backend's replication features and your tolerance for cross-region commit latency.
 
@@ -361,7 +361,7 @@ Here is how I recommend approaching the release when it ships.
 
 **Keep an eye on the cadence.** Beta features in a monthly release train tend to move to general availability within a few releases if users report back. File issues and share results on the dev list. The fastest way to get a beta feature you depend on stabilized is to be one of the people testing it.
 
-For context on how the project handled earlier trust and correctness work, [Apache Polaris 1.7.0 and the Quiet Work of Making a Catalog Trustworthy](https://datalakehousehub.com/blog/apache-polaris-1-7-0/) covers the previous release cycle.
+For context on how the project handled earlier trust and correctness work, [Apache Polaris 1.7.0 and the Quiet Work of Making a Catalog Trustworthy](https://iceberglakehouse.com/posts/apache-polaris-1-7-0/) covers the previous release cycle.
 
 ## Conclusion
 

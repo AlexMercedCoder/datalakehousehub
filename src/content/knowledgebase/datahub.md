@@ -32,7 +32,7 @@ Most teams run DataHub as an observer. It ingests table schemas, properties, and
 | Lineage across pipelines and BI | Yes | Yes | Yes | No |
 | Enforces access on tables | Only in Iceberg catalog mode | No | Through integrations | Yes, with RBAC and credential vending |
 
-The usual pattern: keep the technical catalog as the source of truth for tables and permissions, and let DataHub be the place people search, document, and trace lineage. For a longer comparison, read [Metadata Platforms in 2026: DataHub, OpenMetadata, Atlan, and Catalog Convergence](/blog/metadata-platforms-in-2026/).
+The usual pattern: keep the technical catalog as the source of truth for tables and permissions, and let DataHub be the place people search, document, and trace lineage. For a longer comparison, read [Metadata Platforms in 2026: DataHub, OpenMetadata, Atlan, and Catalog Convergence](https://iceberglakehouse.com/posts/metadata-platforms-in-2026/).
 
 ## Frequently Asked Questions
 

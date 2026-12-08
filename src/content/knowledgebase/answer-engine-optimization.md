@@ -38,7 +38,7 @@ Data teams face a parallel problem internally. AI agents and [retrieval-augmente
 - **A [semantic layer](/knowledgebase/semantic-layer/)** that defines metrics like "active customer" once, so an agent writing SQL uses the governed definition instead of guessing.
 - **Documents chunked by heading,** so each retrieved passage is self-contained (see [chunking strategies for RAG](/knowledgebase/chunking-strategies-for-rag/)).
 
-For how this plays out with lakehouse data, see [RAG Isn't a Modeling Problem. It's a Data Engineering Problem.](/blog/2026-01-rag-isnt-the-problem/), [Why Your AI Initiatives Fail Without a Semantic Layer](/blog/2026-02-semantic-layer-05-why-ai-fails-without/), and [AI-Ready Metadata Prevents Query Failures](/blog/ai-ready-metadata-lineage-quality-llm-query-failures/).
+For how this plays out with lakehouse data, see [RAG Isn't a Modeling Problem. It's a Data Engineering Problem.](https://iceberglakehouse.com/posts/2026-01-rag-isnt-the-problem/), [Why Your AI Initiatives Fail Without a Semantic Layer](/blog/2026-02-semantic-layer-05-why-ai-fails-without/), and [AI-Ready Metadata Prevents Query Failures](https://iceberglakehouse.com/posts/ai-ready-metadata-lineage-quality-llm-query-failures/).
 
 ## Summary
 

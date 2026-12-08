@@ -35,7 +35,7 @@ Dictionaries also speed up reads. A reader can check whether a filter value appe
 * **Sort or cluster data.** Sorting by a low-cardinality column creates long runs of identical IDs, which RLE then compresses well. Iceberg sort orders and compaction with a sort strategy apply this at scale.
 * **Leave high-cardinality columns alone.** For IDs and free text, newer encodings such as FSST for strings target the cases dictionaries cannot handle.
 
-For more depth, see [Encoding in Parquet](/blog/2024-10-all-about-parquet-part-06/), [What is Apache Parquet? Columns, Encoding, and Performance](/blog/2026-04-apache-parquet/), and [FSST and ALP: The Two Encodings Fixing Parquet's Weakest Compression Cases](/blog/fsst-alp-parquet-encodings/).
+For more depth, see [Encoding in Parquet](https://iceberglakehouse.com/posts/2024-10-all-about-parquet-part-06/), [What is Apache Parquet? Columns, Encoding, and Performance](/blog/2026-04-apache-parquet/), and [FSST and ALP: The Two Encodings Fixing Parquet's Weakest Compression Cases](https://iceberglakehouse.com/posts/fsst-alp-parquet-encodings/).
 
 ## Frequently Asked Questions
 

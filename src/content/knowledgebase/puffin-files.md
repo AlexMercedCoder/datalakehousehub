@@ -34,7 +34,7 @@ In Iceberg format version 3, `deletion-vector-v1` blobs replace position delete 
 | Scope | One entry per data or delete file | Can cover many data files | One blob per column set or per data file |
 | Read pattern | Every query plan | Every read of affected data files | Footer plus one range read per needed blob |
 
-Puffin is separate from Iceberg's partition statistics files, which store per-partition counts and sizes as rows in an ordinary data format such as Parquet. For the byte-level layout, read [Inside the Puffin File Format](/blog/inside-the-puffin-file-format/). For how deletion vectors change [merge-on-read](/knowledgebase/merge-on-read/) performance, see [How Iceberg V3 Deletion Vectors Fixed Merge-on-Read for Streaming Tables](/blog/iceberg-v3-deletion-vectors-merge-on-read/), and for the other statistics file type, [Partition Statistics Files in Apache Iceberg](/blog/iceberg-partition-statistics-files/).
+Puffin is separate from Iceberg's partition statistics files, which store per-partition counts and sizes as rows in an ordinary data format such as Parquet. For the byte-level layout, read [Inside the Puffin File Format](https://iceberglakehouse.com/posts/inside-the-puffin-file-format/). For how deletion vectors change [merge-on-read](/knowledgebase/merge-on-read/) performance, see [How Iceberg V3 Deletion Vectors Fixed Merge-on-Read for Streaming Tables](https://iceberglakehouse.com/posts/iceberg-v3-deletion-vectors-merge-on-read/), and for the other statistics file type, [Partition Statistics Files in Apache Iceberg](https://iceberglakehouse.com/posts/iceberg-partition-statistics-files/).
 
 ## Frequently Asked Questions
 

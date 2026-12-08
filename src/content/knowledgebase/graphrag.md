@@ -53,7 +53,7 @@ GraphRAG is usually discussed for unstructured text, but enterprise questions of
 
 ## Related Reading
 
-* [Graphs in AI Engineering Have Solved Three Problems. The Fourth Is the Plan.](/blog/graphs-in-ai-engineering/)
+* [Graphs in AI Engineering Have Solved Three Problems. The Fourth Is the Plan.](https://iceberglakehouse.com/posts/graphs-in-ai-engineering/)
 * [Graph database](/knowledgebase/graph-database/)
 * [Hybrid search](/knowledgebase/hybrid-search/)
 

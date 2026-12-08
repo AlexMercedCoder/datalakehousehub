@@ -36,7 +36,7 @@ For local work, the role MinIO plays is narrow: it exercises the S3 code path (p
 
 A typical local stack runs four containers: an S3-compatible store with a `warehouse` bucket, an Iceberg REST catalog (the `apache/iceberg-rest-fixture` image or [Apache Polaris](/knowledgebase/apache-polaris/)) configured with the store's endpoint, Spark or Dremio as the engine, and a one-shot client container that creates the bucket on startup. The engine creates a table through the catalog, the catalog records the metadata location, and the engine writes Parquet data files and Iceberg metadata files into the bucket. Swapping the store for AWS S3 later changes only the endpoint and credentials, not the table.
 
-For a full walkthrough, see [Local Iceberg Development Environments: Docker, MinIO, and In-Memory Catalogs for CI](/blog/local-iceberg-development-environments/) and [Block vs. Object Storage](/blog/block-vs-object-storage-deep-dive/).
+For a full walkthrough, see [Local Iceberg Development Environments: Docker, MinIO, and In-Memory Catalogs for CI](https://iceberglakehouse.com/posts/local-iceberg-development-environments/) and [Block vs. Object Storage](https://iceberglakehouse.com/posts/block-vs-object-storage-deep-dive/).
 
 ## Frequently Asked Questions
 

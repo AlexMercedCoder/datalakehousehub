@@ -312,6 +312,8 @@ For background, see the [REST catalog API endpoint reference](https://iceberglak
 
 **Sources:** [Polaris dev thread, Nov 25, 2026 message](https://www.mail-archive.com/dev@polaris.apache.org/msg06653.html) · [Polaris PR #6089](https://github.com/apache/polaris/pull/6089)
 
+The same cleanup is reaching table config, where [table-scoped token keys in LoadTableResult are being deprecated](https://iceberglakehouse.com/posts/iceberg-rest-table-config-token-deprecation/).
+
 ## Keep Going
 
 If this piece was useful, I have written a lot more on catalogs and governance. *Apache Polaris: The Definitive Guide* (O'Reilly) covers Polaris's catalog model, storage configuration, and credential vending in depth. You can find every book I have written, across lakehouse architecture, Apache Iceberg, Apache Polaris, and AI, at [books.alexmerced.com](https://books.alexmerced.com).

@@ -38,7 +38,7 @@ HMS did not disappear with Iceberg. Iceberg's Hive catalog uses HMS to store a p
 
 ## Migrating from Hive to Iceberg
 
-Iceberg provides Spark procedures for moving Hive tables without copying data: `snapshot` creates a test Iceberg table over the existing files, `migrate` converts the table in place, and `add_files` registers existing files into an Iceberg table. A full rewrite with `CREATE TABLE AS SELECT` costs more but lets you fix file sizes and partitioning. For the tradeoffs, read [Migrating Into Iceberg Without Moving Data](/blog/iceberg-in-place-migration/) and [Migrating to Apache Iceberg: Strategies for Every Source System](/blog/2026-04-29-apache-iceberg-masterclass-15-migrating-to-iceberg/). See also the [Hive Metastore](/knowledgebase/hive-metastore/) glossary entry.
+Iceberg provides Spark procedures for moving Hive tables without copying data: `snapshot` creates a test Iceberg table over the existing files, `migrate` converts the table in place, and `add_files` registers existing files into an Iceberg table. A full rewrite with `CREATE TABLE AS SELECT` costs more but lets you fix file sizes and partitioning. For the tradeoffs, read [Migrating Into Iceberg Without Moving Data](https://iceberglakehouse.com/posts/iceberg-in-place-migration/) and [Migrating to Apache Iceberg: Strategies for Every Source System](/blog/2026-04-29-apache-iceberg-masterclass-15-migrating-to-iceberg/). See also the [Hive Metastore](/knowledgebase/hive-metastore/) glossary entry.
 
 ## Summary
 

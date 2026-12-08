@@ -38,7 +38,7 @@ A typical pattern: ingestion appends to a bronze Iceberg table; a scheduled Spar
 
 Some teams skip physical silver tables for simple sources and define silver as SQL views over bronze, materializing only when query cost or latency demands it. Engines with view and reflection or materialized view support make that trade cheap to revisit.
 
-For a fuller walkthrough, see [What is Three-Tier Data (Bronze, Silver, Gold)](/blog/2024-10-bronze-silver-gold-data/) and [Data Quality Is a Pipeline Problem, Not a Dashboard Problem](/blog/2026-02-de-best-practices-03-data-quality-first/).
+For a fuller walkthrough, see [What is Three-Tier Data (Bronze, Silver, Gold)](https://iceberglakehouse.com/posts/2024-10-bronze-silver-gold-data/) and [Data Quality Is a Pipeline Problem, Not a Dashboard Problem](/blog/2026-02-de-best-practices-03-data-quality-first/).
 
 ## Frequently Asked Questions
 

@@ -34,7 +34,7 @@ Engines that use event time track a watermark, an estimate of how far event time
 
 For lakehouse tables the processing model is only half the story. An [Apache Iceberg](/knowledgebase/apache-iceberg/) table becomes visible to readers only when a commit creates a new snapshot. Flink's Iceberg sink commits on each checkpoint, so a Flink job with a one-minute checkpoint interval delivers data to Iceberg readers roughly once a minute, no matter how fast the operators run. Committing every few seconds creates many small files and snapshots, which then need compaction.
 
-That is why many architectures split the path: [Apache Kafka](/knowledgebase/apache-kafka/) or [Apache Fluss](/knowledgebase/apache-fluss/) serve sub-second reads, and Iceberg holds the durable, queryable history on a minute-level cadence. For details, read [Real-Time Lakehouse Patterns with Apache Flink and Iceberg](/blog/2026-05-real-time-lakehouse-flink/), [The State of Streaming to Apache Iceberg in July 2026](/blog/streaming-to-iceberg-july-2026/), and [Batch vs. Streaming: Choose the Right Processing Model](/blog/2026-02-de-best-practices-06-batch-vs-streaming/).
+That is why many architectures split the path: [Apache Kafka](/knowledgebase/apache-kafka/) or [Apache Fluss](/knowledgebase/apache-fluss/) serve sub-second reads, and Iceberg holds the durable, queryable history on a minute-level cadence. For details, read [Real-Time Lakehouse Patterns with Apache Flink and Iceberg](/blog/2026-05-real-time-lakehouse-flink/), [The State of Streaming to Apache Iceberg in July 2026](https://iceberglakehouse.com/posts/streaming-to-iceberg-july-2026/), and [Batch vs. Streaming: Choose the Right Processing Model](/blog/2026-02-de-best-practices-06-batch-vs-streaming/).
 
 ## Summary
 

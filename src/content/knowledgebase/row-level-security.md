@@ -41,7 +41,7 @@ The [Apache Iceberg](/knowledgebase/apache-iceberg/) table format does not defin
 
 The last row is the important caveat. RLS only holds if every path to the data goes through an engine that enforces it. If a REST catalog vends storage credentials to a client, or an analyst has direct S3 access, the client can read the Parquet files and bypass the policy. A sound lakehouse design keeps sensitive tables readable only through trusted engines, or splits restricted data into separate tables or namespaces with their own grants.
 
-For more detail, read [Securing Apache Iceberg Tables with Fine-Grained Row and Column Level Access Control](/blog/iceberg-row-column-access-control/) and [Governance-as-Code for the Lakehouse](/blog/governance-as-code-lakehouse-rest-catalog/). Related glossary entries: [column-level security](/knowledgebase/column-level-security/), [data masking](/knowledgebase/data-masking/), and [role-based access control](/knowledgebase/role-based-access-control/).
+For more detail, read [Securing Apache Iceberg Tables with Fine-Grained Row and Column Level Access Control](https://iceberglakehouse.com/posts/iceberg-row-column-access-control/) and [Governance-as-Code for the Lakehouse](https://iceberglakehouse.com/posts/governance-as-code-lakehouse-rest-catalog/). Related glossary entries: [column-level security](/knowledgebase/column-level-security/), [data masking](/knowledgebase/data-masking/), and [role-based access control](/knowledgebase/role-based-access-control/).
 
 ## Security and Query Performance
 

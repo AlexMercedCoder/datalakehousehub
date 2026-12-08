@@ -35,7 +35,7 @@ The line between a TSDB and a lakehouse is getting thinner. InfluxDB 3 is built 
 | Query language | SQL, InfluxQL, PromQL, depending on product | SQL in Dremio, Trino, Spark, DuckDB |
 | Cost of long history | Grows with the TSDB's storage | Object storage pricing |
 
-A common split is hot and cold: keep the last days or weeks in the TSDB for alerting and live dashboards, and land the full history in Iceberg for analysis alongside customer, asset, and financial tables. For a worked design, read [Logs, Traces, and Metrics as Tables: Building an OpenTelemetry Data Lake on Iceberg](/blog/opentelemetry-data-lake-on-iceberg/) and [The Real-Time Lakehouse with Streaming and Iceberg](/blog/real-time-lakehouse-streaming-sql-cold-iceberg-storage/).
+A common split is hot and cold: keep the last days or weeks in the TSDB for alerting and live dashboards, and land the full history in Iceberg for analysis alongside customer, asset, and financial tables. For a worked design, read [Logs, Traces, and Metrics as Tables: Building an OpenTelemetry Data Lake on Iceberg](https://iceberglakehouse.com/posts/opentelemetry-data-lake-on-iceberg/) and [The Real-Time Lakehouse with Streaming and Iceberg](https://iceberglakehouse.com/posts/real-time-lakehouse-streaming-sql-cold-iceberg-storage/).
 
 ## Summary
 

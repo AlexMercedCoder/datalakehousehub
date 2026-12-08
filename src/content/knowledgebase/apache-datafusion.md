@@ -21,7 +21,7 @@ DataFusion started as a subproject of Apache Arrow and became its own Apache top
 
 DataFusion learns about [Apache Iceberg](/knowledgebase/apache-iceberg/) through an integration crate that implements its catalog and table traits on top of iceberg-rust. Once you register an Iceberg catalog, such as an [Iceberg REST catalog](/knowledgebase/rest-catalog-specification/) served by [Apache Polaris](/knowledgebase/apache-polaris/), namespaces appear as schemas and tables become queryable with SQL. Scans use Iceberg metadata to prune manifests and data files before reading Parquet.
 
-In September 2026 the Iceberg and DataFusion communities voted to move that integration out of `apache/iceberg-rust` into a new `apache/datafusion-iceberg` repository under the DataFusion project. [Why the Iceberg DataFusion Integration Is Moving](/blog/datafusion-iceberg-moves-to-apache-datafusion/) explains what moved and why. DataFusion also powers native Iceberg scans for Spark through Comet; see [DataFusion Comet 1.0 and Spark on Iceberg](/blog/datafusion-comet-1-spark-iceberg/).
+In September 2026 the Iceberg and DataFusion communities voted to move that integration out of `apache/iceberg-rust` into a new `apache/datafusion-iceberg` repository under the DataFusion project. [Why the Iceberg DataFusion Integration Is Moving](https://iceberglakehouse.com/posts/datafusion-iceberg-moves-to-apache-datafusion/) explains what moved and why. DataFusion also powers native Iceberg scans for Spark through Comet; see [DataFusion Comet 1.0 and Spark on Iceberg](https://iceberglakehouse.com/posts/datafusion-comet-1-spark-iceberg/).
 
 ## DataFusion vs Other Lakehouse Engines
 

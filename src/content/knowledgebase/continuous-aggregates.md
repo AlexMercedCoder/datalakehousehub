@@ -44,7 +44,7 @@ Lakehouse tables in Apache Iceberg do not have a built-in continuous aggregate o
 
 The design questions are the same in every system. Decide which grain (minute, hour, day) the consumers need, how late data is allowed to arrive and still be counted, and whether readers must see the newest few minutes. Those answers determine the refresh window, the refresh frequency, and whether you need a real-time merge of raw and summarized data.
 
-For related concepts, see the [materialized view](/knowledgebase/materialized-view/) and [time-series database](/knowledgebase/time-series-database/) entries, and the Hub post on [autonomous Reflections in the agentic lakehouse](/blog/autonomous-reflections-agentic-lakehouse/).
+For related concepts, see the [materialized view](/knowledgebase/materialized-view/) and [time-series database](/knowledgebase/time-series-database/) entries, and the Hub post on [autonomous Reflections in the agentic lakehouse](https://iceberglakehouse.com/posts/autonomous-reflections-agentic-lakehouse/).
 
 ## Summary
 

@@ -24,7 +24,7 @@ The main cost is running the same logic twice in two systems. When the batch cod
 
 ## Lambda on a Modern Lakehouse
 
-The batch-plus-speed split still shows up, in a lighter form. A typical [Apache Iceberg](/knowledgebase/apache-iceberg/) lakehouse might stream events into Iceberg tables with Flink every minute while nightly Spark or dbt jobs rebuild gold tables and fix late-arriving data. The difference from classic Lambda is that both paths write to the same open tables, so a single engine such as Dremio or Trino can query one copy of the data instead of merging two serving stores. [The Real-Time Lakehouse with Streaming and Iceberg](/blog/real-time-lakehouse-streaming-sql-cold-iceberg-storage/) covers that hot and cold split.
+The batch-plus-speed split still shows up, in a lighter form. A typical [Apache Iceberg](/knowledgebase/apache-iceberg/) lakehouse might stream events into Iceberg tables with Flink every minute while nightly Spark or dbt jobs rebuild gold tables and fix late-arriving data. The difference from classic Lambda is that both paths write to the same open tables, so a single engine such as Dremio or Trino can query one copy of the data instead of merging two serving stores. [The Real-Time Lakehouse with Streaming and Iceberg](https://iceberglakehouse.com/posts/real-time-lakehouse-streaming-sql-cold-iceberg-storage/) covers that hot and cold split.
 
 ## Lambda vs Kappa vs Streaming Lakehouse
 

@@ -38,7 +38,7 @@ That cross-engine view supports several jobs:
 * **Governance and compliance:** show where regulated data flowed, which complements [data provenance](/knowledgebase/data-provenance/) and [data observability](/knowledgebase/data-observability/) tooling.
 * **AI context:** lineage tells an analytics agent which tables are derived from which sources and how fresh they are, which helps it pick trustworthy inputs.
 
-The Hub's [OpenLineage as the Spine of Data Observability](/blog/2026-05-openlineage-observability/) walks through a working setup, and [The Context Layer for AI Agents](/blog/context-layer-semantic-lineage-quality-ai-agents/) covers its role for agents.
+The Hub's [OpenLineage as the Spine of Data Observability](/blog/2026-05-openlineage-observability/) walks through a working setup, and [The Context Layer for AI Agents](https://iceberglakehouse.com/posts/context-layer-semantic-lineage-quality-ai-agents/) covers its role for agents.
 
 ## Summary
 

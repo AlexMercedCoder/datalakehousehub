@@ -39,8 +39,8 @@ Flight is also used for services beyond SQL engines: feature stores, data APIs, 
 
 ## Related Reading
 
-* [Apache Arrow Flight and ADBC, and Why Database Connectivity Finally Went Columnar](/blog/arrow-flight-adbc-explained/)
-* [Arrow Flight SQL and ADBC: Why the Database Driver Is the Slowest Part of Your Query](/blog/arrow-flight-sql-adbc-connectivity/)
+* [Apache Arrow Flight and ADBC, and Why Database Connectivity Finally Went Columnar](https://iceberglakehouse.com/posts/arrow-flight-adbc-explained/)
+* [Arrow Flight SQL and ADBC: Why the Database Driver Is the Slowest Part of Your Query](https://iceberglakehouse.com/posts/arrow-flight-sql-adbc-connectivity/)
 * [Columnar format](/knowledgebase/columnar-format/)
 
 ## Learn More

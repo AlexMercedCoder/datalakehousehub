@@ -45,7 +45,7 @@ Dimensional techniques still apply. Gold tables often follow a [star schema](/kn
 
 ## Physical Gold Tables vs a Semantic Layer
 
-Every physical gold table is another pipeline to schedule and another copy to keep in sync. Many teams now keep bronze and silver as physical Iceberg tables and define much of gold as views in a [semantic layer](/knowledgebase/semantic-layer/), materializing only the views that need it for speed (for example with Dremio Reflections). That keeps metric definitions in one place for BI tools and AI agents alike. For the pattern in practice, read [What is Three-Tier Data (Bronze, Silver, Gold)](/blog/2024-10-bronze-silver-gold-data/), [Data Modeling for the Lakehouse: What Changes](/blog/2026-02-data-modeling-04-data-modeling-lakehouse/), and [What Is a Semantic Layer?](/blog/2026-02-semantic-layer-01-what-is-a-semantic-layer/).
+Every physical gold table is another pipeline to schedule and another copy to keep in sync. Many teams now keep bronze and silver as physical Iceberg tables and define much of gold as views in a [semantic layer](/knowledgebase/semantic-layer/), materializing only the views that need it for speed (for example with Dremio Reflections). That keeps metric definitions in one place for BI tools and AI agents alike. For the pattern in practice, read [What is Three-Tier Data (Bronze, Silver, Gold)](https://iceberglakehouse.com/posts/2024-10-bronze-silver-gold-data/), [Data Modeling for the Lakehouse: What Changes](/blog/2026-02-data-modeling-04-data-modeling-lakehouse/), and [What Is a Semantic Layer?](/blog/2026-02-semantic-layer-01-what-is-a-semantic-layer/).
 
 ## Frequently Asked Questions
 

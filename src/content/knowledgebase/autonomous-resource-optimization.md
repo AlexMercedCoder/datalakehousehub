@@ -40,8 +40,8 @@ An open lakehouse built on [Apache Iceberg](/knowledgebase/apache-iceberg/) puts
 
 ## Related Reading
 
-* [When the Query Optimizer Starts Managing Its Own Materializations](/blog/autonomous-reflections-agentic-lakehouse/)
-* [Autonomous Table Optimization When Your Query Workload Stops Being Predictable](/blog/autonomous-table-optimization/)
+* [When the Query Optimizer Starts Managing Its Own Materializations](https://iceberglakehouse.com/posts/autonomous-reflections-agentic-lakehouse/)
+* [Autonomous Table Optimization When Your Query Workload Stops Being Predictable](https://iceberglakehouse.com/posts/autonomous-table-optimization/)
 * [Data compaction](/knowledgebase/data-compaction/)
 
 ## Learn More

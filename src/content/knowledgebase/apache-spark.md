@@ -72,7 +72,7 @@ When reading these formats, Spark uses table metadata to skip files that cannot 
 | Low-latency streaming ingestion | Micro-batch; Real-Time Mode is stateless only | Not a streaming engine | Strong fit |
 | Python and ML in the same job | PySpark and MLlib | Limited | Limited |
 
-For hands-on guides, read [Intro to Apache Iceberg with Apache Polaris and Apache Spark](/blog/2025-10-intro-to-apache-iceberg-with-apache-polaris-and-apache-spark/), [DataFusion Comet 1.0 and What Native Rust Scans Change for Spark on Iceberg](/blog/datafusion-comet-1-spark-iceberg/), and, for smaller jobs that do not need a cluster, [Building Iceberg Pipelines in Python Without Standing Up Spark](/blog/python-native-iceberg-pipelines/).
+For hands-on guides, read [Intro to Apache Iceberg with Apache Polaris and Apache Spark](https://iceberglakehouse.com/posts/2025-10-intro-to-apache-iceberg-with-apache-polaris-and-apache-spark/), [DataFusion Comet 1.0 and What Native Rust Scans Change for Spark on Iceberg](https://iceberglakehouse.com/posts/datafusion-comet-1-spark-iceberg/), and, for smaller jobs that do not need a cluster, [Building Iceberg Pipelines in Python Without Standing Up Spark](https://iceberglakehouse.com/posts/python-native-iceberg-pipelines/).
 
 ## Summary of Technical Value
 

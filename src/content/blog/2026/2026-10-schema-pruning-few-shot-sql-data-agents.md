@@ -20,7 +20,7 @@ The usual first fix is to paste more schema into the prompt. That makes things w
 
 The fix that works is the opposite: give the model less. Retrieve the handful of tables a question needs, keep only the columns that matter, add the join keys that connect them, ground the filters in real values, and show the model two to four worked examples whose SQL has the right shape. This article walks through each of those steps, with working Python, and covers how they fail in production.
 
-This piece is a narrow, practical companion to [Context Engineering for Data Agents](https://datalakehousehub.com/blog/context-engineering-for-data-agents/), which explains why text-to-SQL accuracy collapses on enterprise schemas and what kinds of context agents need. Here the focus is the mechanics of pruning a schema and choosing examples.
+This piece is a narrow, practical companion to [Context Engineering for Data Agents](https://iceberglakehouse.com/posts/context-engineering-for-data-agents/), which explains why text-to-SQL accuracy collapses on enterprise schemas and what kinds of context agents need. Here the focus is the mechanics of pruning a schema and choosing examples.
 
 A disclosure: I work at Dremio, which builds an AI Semantic Layer that agents use for business context. The techniques below are engine-neutral and work over any catalog that exposes table and column metadata.
 
@@ -445,7 +445,7 @@ The symptom is filters that return zero rows. The business renamed a category, a
 
 This one is a design error, not a runtime symptom. Pruning decides what the model sees. It does not decide what the user is allowed to query. A clever prompt or a retrieval miss can still lead the model to reference a table outside the pruned set, and a bug can let a query slip past the validator. Enforce access control in the engine and the catalog, with the agent running under the user's identity or a scoped service identity. Treat pruning as a relevance tool only.
 
-For a catalog of how syntactically valid queries still return wrong numbers, see [Twelve Queries That Pass Every Schema Check and Still Return the Wrong Number](https://datalakehousehub.com/blog/semantic-failure-catalog-ai-agent-queries/).
+For a catalog of how syntactically valid queries still return wrong numbers, see [Twelve Queries That Pass Every Schema Check and Still Return the Wrong Number](https://iceberglakehouse.com/posts/semantic-failure-catalog-ai-agent-queries/).
 
 ## Measuring and Operating the Pipeline
 

@@ -43,7 +43,7 @@ LLM inference increasingly runs the same way. Several platforms expose model cal
 
 Inference cost is driven by model size and hardware. Quantization stores weights at lower precision (for example 8-bit or 4-bit instead of 16- or 32-bit), shrinking memory use and speeding up execution, usually with a small accuracy loss that should be measured. Runtimes such as ONNX Runtime and NVIDIA TensorRT optimize models for specific hardware, and LLM servers such as vLLM batch many requests together to keep GPUs busy.
 
-For lakehouse-specific examples, see [Fast Classification Models, LLMs, and the Apache Iceberg Lakehouse](/blog/jev-classification-models-iceberg-lakehouse/) and [Bringing MLflow and Data Pipelines Closer Together](/blog/2026-05-mlflow-data-pipelines/).
+For lakehouse-specific examples, see [Fast Classification Models, LLMs, and the Apache Iceberg Lakehouse](https://iceberglakehouse.com/posts/jev-classification-models-iceberg-lakehouse/) and [Bringing MLflow and Data Pipelines Closer Together](/blog/2026-05-mlflow-data-pipelines/).
 
 ## Summary
 

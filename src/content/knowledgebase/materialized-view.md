@@ -27,7 +27,7 @@ If analysts have to query a materialized view by name, every dashboard must be r
 
 Snowflake's optimizer can do this for queries against a base table. Dremio's [Data Reflections](/knowledgebase/data-reflections/) are built around it: users never reference a Reflection in SQL. Dremio compares a plan that uses a Reflection against a plan on the raw tables and runs the cheaper one. [Raw reflections](/knowledgebase/raw-reflections/) store a copy of a table or view with chosen columns, partitioning, and sort order, while [aggregation reflections](/knowledgebase/aggregation-reflections/) precompute measures such as SUM and COUNT across chosen dimensions for BI-style `GROUP BY` queries.
 
-For more on how this works in practice, see [When the Query Optimizer Starts Managing Its Own Materializations](/blog/autonomous-reflections-agentic-lakehouse/).
+For more on how this works in practice, see [When the Query Optimizer Starts Managing Its Own Materializations](https://iceberglakehouse.com/posts/autonomous-reflections-agentic-lakehouse/).
 
 ## Tradeoffs
 

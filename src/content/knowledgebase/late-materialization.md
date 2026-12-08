@@ -50,7 +50,7 @@ Lakehouse engines such as Dremio, Trino, Spark, and DuckDB all use metadata-base
 
 ## Related Reading
 
-* [Parquet Page Indexes and the Last Mile of Pruning in Apache Iceberg](/blog/parquet-page-index-pruning-iceberg/)
+* [Parquet Page Indexes and the Last Mile of Pruning in Apache Iceberg](https://iceberglakehouse.com/posts/parquet-page-index-pruning-iceberg/)
 * [Row vs. Column: How Storage Layout Shapes Everything](/blog/2026-04-29-query-engine-optimization-02-row-vs-column-storage/)
 * [Vectorized execution](/knowledgebase/vectorized-execution/)
 

@@ -36,7 +36,7 @@ Each entry is a `manifest_file` struct. The fields that matter most for planning
 
 Planning starts at the manifest list. If a table is partitioned by `days(event_ts)` and a query filters on one week, the engine compares that range to each manifest's partition `lower_bound` and `upper_bound` and skips manifests that cannot match, without opening them. Only the surviving manifests are read, where per-file column statistics prune further.
 
-This works best when manifests are clustered by partition. If each manifest spans every partition, the summaries overlap and nothing gets skipped. Spark's `rewrite_manifests` procedure regroups manifests so the summaries become selective again; see [Avoiding Metadata Bloat with Snapshot Expiration and Rewriting Manifests](/blog/iceberg-metadata-bloat-cleanup/).
+This works best when manifests are clustered by partition. If each manifest spans every partition, the summaries overlap and nothing gets skipped. Spark's `rewrite_manifests` procedure regroups manifests so the summaries become selective again; see [Avoiding Metadata Bloat with Snapshot Expiration and Rewriting Manifests](https://iceberglakehouse.com/posts/iceberg-metadata-bloat-cleanup/).
 
 ## Time Travel and Snapshot Expiration
 
@@ -51,7 +51,7 @@ FROM catalog.db.events.manifests;
 
 ## The Manifest List in Iceberg v4
 
-Today every commit rewrites the manifest list, so commit cost grows with the number of manifests, which hurts high-frequency streaming writes. Iceberg v4 design work proposes a root manifest that would replace the manifest list and let small commits write a single metadata file. As of October 2026 these are proposals under discussion, not a released spec. For background, read [Understanding the Apache Iceberg Manifest List](/blog/2024-8-understanding-apache-iceberg-manifest-list/) and [Iceberg v4's Adaptive Metadata Tree](/blog/iceberg-v4-adaptive-metadata-tree/).
+Today every commit rewrites the manifest list, so commit cost grows with the number of manifests, which hurts high-frequency streaming writes. Iceberg v4 design work proposes a root manifest that would replace the manifest list and let small commits write a single metadata file. As of October 2026 these are proposals under discussion, not a released spec. For background, read [Understanding the Apache Iceberg Manifest List](https://iceberglakehouse.com/posts/2024-8-understanding-apache-iceberg-manifest-list/) and [Iceberg v4's Adaptive Metadata Tree](https://iceberglakehouse.com/posts/iceberg-v4-adaptive-metadata-tree/).
 
 ## Summary
 

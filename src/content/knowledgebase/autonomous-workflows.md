@@ -42,7 +42,7 @@ Table maintenance is a common example: a workflow watches for small files or del
 
 ## Related Reading
 
-* [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](/blog/orchestration-in-2026/)
+* [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](https://iceberglakehouse.com/posts/orchestration-in-2026/)
 * [Pipeline orchestration](/knowledgebase/pipeline-orchestration/)
 * [AI agents](/knowledgebase/ai-agents/)
 

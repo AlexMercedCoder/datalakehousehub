@@ -39,7 +39,7 @@ The catalog link deserves special attention. With credential vending, the catalo
 
 Older network designs encrypted only traffic that crossed the internet and trusted everything inside the firewall. A [zero trust architecture](/knowledgebase/zero-trust-architecture/) assumes the internal network can be compromised, so internal service-to-service traffic is also encrypted and authenticated, often with mTLS issued by an internal certificate authority. This limits what an attacker can read or impersonate after getting a foothold; it does not replace access control, auditing, or encryption at rest.
 
-For how transit encryption fits with Parquet modular encryption and Iceberg table encryption, see [File Encryption for the Lakehouse](/blog/lakehouse-encryption-deep-dive/).
+For how transit encryption fits with Parquet modular encryption and Iceberg table encryption, see [File Encryption for the Lakehouse](https://iceberglakehouse.com/posts/lakehouse-encryption-deep-dive/).
 
 ## Learn More
 To learn more about the [Data Lakehouse](/data-lakehouse/), read [The Lakehouse Built for Everyone](https://books.alexmerced.com/books/the-lakehouse-built-for-everyone/) by Alex Merced. You can find this and other books by Alex Merced at [books.alexmerced.com](https://books.alexmerced.com).

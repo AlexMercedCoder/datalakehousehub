@@ -35,7 +35,7 @@ Analytics work divides naturally into roles. A planner interprets the business q
 
 The lakehouse supplies what keeps those agents consistent with each other. A shared catalog gives every agent the same view of what data exists. Governed views and metric definitions keep two agents from computing "revenue" two different ways. Catalog-enforced access controls apply to each agent's credentials, so a retrieval agent cannot read data the requesting user is not allowed to see. Agent actions and results can also be logged to Iceberg tables for audit and evaluation.
 
-See [Turning an Analytics Question Into a Verified Agentic Graph](/blog/ags-multi-agent-analytics-workflow/), [Metric Contracts in Code](/blog/metric-contracts-code-multi-agent/), and the [AI agents](/knowledgebase/ai-agents/) glossary entry.
+See [Turning an Analytics Question Into a Verified Agentic Graph](https://iceberglakehouse.com/posts/ags-multi-agent-analytics-workflow/), [Metric Contracts in Code](https://iceberglakehouse.com/posts/metric-contracts-code-multi-agent/), and the [AI agents](/knowledgebase/ai-agents/) glossary entry.
 
 ## Summary
 

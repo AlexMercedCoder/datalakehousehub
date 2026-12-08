@@ -37,7 +37,7 @@ Flink is one of the most common ways to stream data into [Apache Iceberg](/knowl
 
 Related projects build on Flink for the lakehouse: [Apache Paimon](/knowledgebase/apache-paimon/) began as Flink Table Store, and [Apache Fluss](/knowledgebase/apache-fluss/) provides streaming storage for Flink that tiers data into lakehouse tables. Flink CDC reads database change logs directly into Flink pipelines (see [change data capture](/knowledgebase/change-data-capture/)).
 
-For patterns and trade-offs, read [Real-Time Lakehouse Patterns with Apache Flink and Iceberg](/blog/2026-05-real-time-lakehouse-flink/), [The State of Streaming to Apache Iceberg in July 2026](/blog/streaming-to-iceberg-july-2026/), and [Optimizing Compaction for Streaming Workloads in Apache Iceberg](/blog/iceberg-streaming-compaction/).
+For patterns and trade-offs, read [Real-Time Lakehouse Patterns with Apache Flink and Iceberg](/blog/2026-05-real-time-lakehouse-flink/), [The State of Streaming to Apache Iceberg in July 2026](https://iceberglakehouse.com/posts/streaming-to-iceberg-july-2026/), and [Optimizing Compaction for Streaming Workloads in Apache Iceberg](https://iceberglakehouse.com/posts/iceberg-streaming-compaction/).
 
 ## Summary of Technical Value
 

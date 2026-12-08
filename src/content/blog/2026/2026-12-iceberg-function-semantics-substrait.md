@@ -270,6 +270,8 @@ For related context, see the [materialized view spec vote](https://iceberglakeho
 
 **Sources:** [Matt Topol, Nov 23, 2026](https://www.mail-archive.com/dev@iceberg.apache.org/msg16009.html) · [Issue #19040](https://github.com/apache/iceberg/issues/19040) · [Substrait extensions](https://substrait.io/extensions/) · [Substrait arithmetic functions](https://substrait.io/extensions/functions_arithmetic/)
 
+Ossie is settling the same question one function at a time, and [the OSSIE_SQL_2026 function semantics ledger for December 2026](https://iceberglakehouse.com/posts/ossie-sql-2026-function-semantics-ledger-december-2026/) tracks each ruling, the engines that comply, and the converter rewrites the rest need.
+
 ## Keep Going
 
 If this piece was useful, I have written a lot more on how the Iceberg specification works and evolves. *Apache Iceberg: The Definitive Guide* (O'Reilly) covers partition transforms, the spec's design principles, and how engines implement them. You can find every book I have written, across lakehouse architecture, Apache Iceberg, Apache Polaris, and AI, at [books.alexmerced.com](https://books.alexmerced.com).

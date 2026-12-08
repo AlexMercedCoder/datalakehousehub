@@ -30,7 +30,7 @@ Branching makes the [Write-Audit-Publish](/knowledgebase/write-audit-publish/) (
 2. **Audit:** Data quality checks from tools such as dbt tests or Soda run against the branch, checking for nulls, out-of-range values, and duplicate keys.
 3. **Publish:** If the checks pass, the orchestrator merges the branch into `main`. If they fail, the branch is dropped and production is untouched.
 
-Iceberg also supports branches and tags at the level of a single table, which can be used for WAP without Nessie. Nessie's difference is that its branches cover the whole catalog. For a step-by-step guide, read [Write-Audit-Publish with Apache Iceberg Branches](/blog/write-audit-publish-iceberg-branches/).
+Iceberg also supports branches and tags at the level of a single table, which can be used for WAP without Nessie. Nessie's difference is that its branches cover the whole catalog. For a step-by-step guide, read [Write-Audit-Publish with Apache Iceberg Branches](https://iceberglakehouse.com/posts/write-audit-publish-iceberg-branches/).
 
 ## Querying Branches in Dremio
 
@@ -56,7 +56,7 @@ Dremio's earlier managed catalog, Arctic, was built on Nessie. Dremio's current 
 | Multi-table atomic commits | Yes, through branch merges | Through the REST multi-table commit endpoint where supported | Not documented |
 | Access control | Basic authorization rules; S3 assume-role credentials and request signing | Role-based access control and credential vending | AWS IAM and Lake Formation |
 
-For help choosing a catalog, read [Choosing the Right Iceberg Control Plane: Polaris vs. Unity Catalog vs. Cloud REST](/blog/2026-05-choosing-iceberg-control-plane/), and to try Nessie locally, see [Hands-on with Apache Iceberg on Your Laptop](/blog/2024-9-hands-on-iceberg-dremio-minio-nessie/).
+For help choosing a catalog, read [Choosing the Right Iceberg Control Plane: Polaris vs. Unity Catalog vs. Cloud REST](/blog/2026-05-choosing-iceberg-control-plane/), and to try Nessie locally, see [Hands-on with Apache Iceberg on Your Laptop](https://iceberglakehouse.com/posts/2024-9-hands-on-iceberg-dremio-minio-nessie/).
 
 ## Summary of Technical Value
 

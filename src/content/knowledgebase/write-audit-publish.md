@@ -47,7 +47,7 @@ The choice usually comes down to scope. If a pipeline only touches one table, an
 
 Staging tables used to mean copying large amounts of data. Iceberg changes that because a table is defined by metadata that points to data files. Writing to a branch creates new data files once plus a small amount of metadata. Publishing moves a pointer; the Parquet files are not rewritten or copied. Failed branches leave behind files that snapshot expiration and orphan file cleanup remove later.
 
-For a step-by-step walkthrough with Spark SQL, see [Write-Audit-Publish with Apache Iceberg Branches](/blog/write-audit-publish-iceberg-branches/). For choosing the testing layer, see [Data Quality Tooling Compared](/blog/data-quality-tooling-compared/), and for merging many branches in busy pipelines, see [High-Throughput Branch Merging](/blog/multi-branch-iceberg-merge-automation/).
+For a step-by-step walkthrough with Spark SQL, see [Write-Audit-Publish with Apache Iceberg Branches](https://iceberglakehouse.com/posts/write-audit-publish-iceberg-branches/). For choosing the testing layer, see [Data Quality Tooling Compared](https://iceberglakehouse.com/posts/data-quality-tooling-compared/), and for merging many branches in busy pipelines, see [High-Throughput Branch Merging](https://iceberglakehouse.com/posts/multi-branch-iceberg-merge-automation/).
 
 ## Summary
 

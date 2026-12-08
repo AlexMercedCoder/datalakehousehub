@@ -220,6 +220,8 @@ Three releases on one day showed three different ideas of what an agent gateway 
 
 None of them covers all six controls on its own. For a lakehouse, the reliable pattern is layered: a platform that enforces user-scoped permissions on the actual query, an endpoint that validates audience-specific tokens, and a gateway that inspects what comes back before the model reads it. Run the verification checks above against every endpoint you expose. A control you have tested is worth more than a row in any matrix, including this one.
 
+Gateway controls decide which tools an agent can reach. [Policy that travels with the data](https://datalakehousehub.com/blog/policy-that-travels-with-the-data-lakehouse-enforcement/) covers the layer underneath, where the access rules themselves are enforced.
+
 ## Keep Going
 
 If this piece was useful, I have written a lot more on connecting AI agents to governed lakehouse data. *Apache Polaris: The Definitive Guide* (O'Reilly) covers catalog-level access control and credential vending, which is the layer that decides what an agent's query can actually read. You can find every book I have written, across lakehouse architecture, Apache Iceberg, Apache Polaris, and AI, at [books.alexmerced.com](https://books.alexmerced.com).

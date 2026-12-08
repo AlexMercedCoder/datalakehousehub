@@ -29,7 +29,7 @@ When Spark or Flink jobs write [Apache Iceberg](/knowledgebase/apache-iceberg/) 
 | Footprint | API server, UI, PostgreSQL | Larger, several services | Built in |
 | Best fit | Teams standardizing on OpenLineage that want a light backend | Enterprise-wide discovery and governance | Teams mostly inside one platform |
 
-For more on the standard and the wider tool landscape, read [OpenLineage as the Spine of Data Observability](/blog/2026-05-openlineage-observability/), [Metadata Platforms in 2026](/blog/metadata-platforms-in-2026/), and [Introduction to Data Engineering Concepts: Metadata, Lineage, and Governance](/blog/2025-05-intro-to-data-engineering-concepts-11/).
+For more on the standard and the wider tool landscape, read [OpenLineage as the Spine of Data Observability](/blog/2026-05-openlineage-observability/), [Metadata Platforms in 2026](https://iceberglakehouse.com/posts/metadata-platforms-in-2026/), and [Introduction to Data Engineering Concepts: Metadata, Lineage, and Governance](https://iceberglakehouse.com/posts/2025-05-intro-to-data-engineering-concepts-11/).
 
 ## Frequently Asked Questions
 

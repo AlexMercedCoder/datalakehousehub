@@ -35,7 +35,7 @@ In a lakehouse on Amazon S3, ADLS, or Google Cloud Storage, no compute node owns
 - **Reuse precomputed results.** Materialized views and Dremio Reflections hold query-ready versions of data so frequent queries skip reprocessing the raw tables.
 - **Push work to sources.** When an engine federates across databases, pushing filters and aggregates down keeps the heavy lifting where the data lives.
 
-The Hub post on [storage and compute decoupling in Iceberg](/blog/iceberg-storage-compute-decoupling/) covers the trade-offs, and the [caching](/knowledgebase/caching/) and [Hadoop Distributed File System](/knowledgebase/hadoop-distributed-file-system/) entries cover the two ends of this history.
+The Hub post on [storage and compute decoupling in Iceberg](https://iceberglakehouse.com/posts/iceberg-storage-compute-decoupling/) covers the trade-offs, and the [caching](/knowledgebase/caching/) and [Hadoop Distributed File System](/knowledgebase/hadoop-distributed-file-system/) entries cover the two ends of this history.
 
 ## Summary
 

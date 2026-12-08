@@ -44,7 +44,7 @@ Chunks are data, and they change: documents are updated, chunking rules are tune
 
 With this layout, re-chunking one updated document is a `MERGE` on its `doc_id`, testing a new chunker can happen on an Iceberg branch, and a snapshot ID records exactly which chunks an index was built from. Vector indexes in Milvus, pgvector, or another store can be rebuilt from the table at any time.
 
-For the data engineering side of RAG, read [RAG Isn't a Modeling Problem. It's a Data Engineering Problem.](/blog/2026-01-rag-isnt-the-problem/) and [Vector Search Directly Over Iceberg Tables](/blog/vector-search-over-iceberg-tables/).
+For the data engineering side of RAG, read [RAG Isn't a Modeling Problem. It's a Data Engineering Problem.](https://iceberglakehouse.com/posts/2026-01-rag-isnt-the-problem/) and [Vector Search Directly Over Iceberg Tables](https://iceberglakehouse.com/posts/vector-search-over-iceberg-tables/).
 
 ## Summary of Technical Value
 

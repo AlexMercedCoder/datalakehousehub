@@ -39,7 +39,7 @@ Copy-on-write is the conservative default because it keeps reads simple for ever
 
 It becomes expensive when updates are scattered. A `MERGE` that touches one row in each of a thousand files rewrites all thousand files. Partitioning and sort order help by clustering the rows that tend to change together into fewer files. Tables fed by streaming change data capture, or tables that receive frequent GDPR deletion requests, are usually better served by merge-on-read plus [data compaction](/knowledgebase/data-compaction/).
 
-The Hub's [guide to Iceberg delete files](/blog/2024-8-understanding-apache-iceberg-delete-files/) shows how the merge-on-read side works, and the [row-level deletes](/knowledgebase/row-level-deletes/) entry covers the delete formats Iceberg supports.
+The Hub's [guide to Iceberg delete files](https://iceberglakehouse.com/posts/2024-8-understanding-apache-iceberg-delete-files/) shows how the merge-on-read side works, and the [row-level deletes](/knowledgebase/row-level-deletes/) entry covers the delete formats Iceberg supports.
 
 ## Summary
 

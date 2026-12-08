@@ -29,7 +29,7 @@ Prefect also builds FastMCP, a Python framework for Model Context Protocol serve
 
 Prefect suits lakehouse work that is operational and dynamic. Example: an automation fires when new files land in the raw bucket. A flow appends them to an Iceberg bronze table through Spark or Dremio, runs dbt to rebuild silver and gold tables, then loops over every table whose small-file count crossed a threshold and runs Iceberg's `rewrite_data_files` procedure on each. The list of tables to compact is discovered at runtime, which is where Prefect's plain-Python model is simplest.
 
-Where Prefect is lighter is as a system of record for table-level lineage; teams that need that often pair it with a metadata platform or choose Dagster. For the full comparison, read [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](/blog/orchestration-in-2026/). See also [pipeline orchestration](/knowledgebase/pipeline-orchestration/) and [Apache Iceberg](/knowledgebase/apache-iceberg/).
+Where Prefect is lighter is as a system of record for table-level lineage; teams that need that often pair it with a metadata platform or choose Dagster. For the full comparison, read [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](https://iceberglakehouse.com/posts/orchestration-in-2026/). See also [pipeline orchestration](/knowledgebase/pipeline-orchestration/) and [Apache Iceberg](/knowledgebase/apache-iceberg/).
 
 ## Frequently Asked Questions
 

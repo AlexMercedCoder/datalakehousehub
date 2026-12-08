@@ -29,9 +29,9 @@ An update under merge-on-read is a delete of the old row plus an insert of the n
 
 Row-level deletes are what make frequent changes practical on lakehouse tables. Change data capture pipelines, `MERGE` statements that apply daily corrections, and privacy requests to erase a person's records all need to change a few rows spread across many files. With [copy-on-write](/knowledgebase/copy-on-write/), each of those changes rewrites whole files. With [merge-on-read](/knowledgebase/merge-on-read/) and row-level deletes, the write is small and the cost moves to readers.
 
-That read cost grows as delete files accumulate, so tables using row-level deletes need regular compaction, which rewrites data files with deletes applied and lets the delete files be dropped. For regulatory erasure, the deleted rows remain in older data files until compaction and snapshot expiration remove those files, which the Hub covers in [GDPR hard deletes on Iceberg](/blog/gdpr-hard-deletes-on-iceberg/).
+That read cost grows as delete files accumulate, so tables using row-level deletes need regular compaction, which rewrites data files with deletes applied and lets the delete files be dropped. For regulatory erasure, the deleted rows remain in older data files until compaction and snapshot expiration remove those files, which the Hub covers in [GDPR hard deletes on Iceberg](https://iceberglakehouse.com/posts/gdpr-hard-deletes-on-iceberg/).
 
-Engine support varies by version, so check that every engine reading a table (Dremio, Spark, Trino, Flink, DuckDB, and others) supports the delete formats and table format version you write. The Hub's post on [Iceberg v3 deletion vectors and merge-on-read](/blog/iceberg-v3-deletion-vectors-merge-on-read/) covers the newest format.
+Engine support varies by version, so check that every engine reading a table (Dremio, Spark, Trino, Flink, DuckDB, and others) supports the delete formats and table format version you write. The Hub's post on [Iceberg v3 deletion vectors and merge-on-read](https://iceberglakehouse.com/posts/iceberg-v3-deletion-vectors-merge-on-read/) covers the newest format.
 
 ## Summary
 

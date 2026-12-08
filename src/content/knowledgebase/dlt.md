@@ -38,7 +38,7 @@ A common pattern is to use dlt for the [bronze layer](/knowledgebase/bronze-laye
 | Iceberg output | Filesystem destination via PyIceberg | Iceberg destinations available | Managed data lake destinations |
 | Best fit | Engineers who want code-first pipelines | Teams that want many prebuilt connectors | Teams that want no pipeline operations |
 
-For a longer comparison, read [The Lakehouse Ingestion Tool Landscape: Fivetran, Airbyte, dlt, and CDC vs Batch](/blog/lakehouse-ingestion-tools/).
+For a longer comparison, read [The Lakehouse Ingestion Tool Landscape: Fivetran, Airbyte, dlt, and CDC vs Batch](https://iceberglakehouse.com/posts/lakehouse-ingestion-tools/).
 
 ## Summary
 

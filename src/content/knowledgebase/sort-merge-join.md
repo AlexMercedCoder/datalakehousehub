@@ -32,7 +32,7 @@ With both sides sorted, the worker keeps a pointer into each. If the keys match,
 
 The shuffle and sort can be skipped when the data is already laid out by the join key. In Spark, bucketed Hive tables have long allowed this. With [Apache Iceberg](/knowledgebase/apache-iceberg/), Spark 3.3 and later can perform storage-partitioned joins: if both tables are partitioned with the same `bucket(N, key)` transform and the right settings are enabled (including `spark.sql.sources.v2.bucketing.enabled`), Spark joins matching buckets directly with no exchange step. You can confirm it with `EXPLAIN` by checking that no Exchange node appears on either side.
 
-Sorting files by the join key, or [Z-ordering](/knowledgebase/z-ordering/), improves file skipping for filters but does not by itself remove the shuffle. Matching bucket layouts on both tables is what does that. For a full walkthrough, read [Storage-Partitioned Joins and the Bucket Transform](/blog/storage-partitioned-joins-and-the-bucket-transform/) and [Hash, Sort-Merge, Broadcast: How Distributed Joins Work](/blog/2026-04-29-query-engine-optimization-09-distributed-joins/).
+Sorting files by the join key, or [Z-ordering](/knowledgebase/z-ordering/), improves file skipping for filters but does not by itself remove the shuffle. Matching bucket layouts on both tables is what does that. For a full walkthrough, read [Storage-Partitioned Joins and the Bucket Transform](https://iceberglakehouse.com/posts/storage-partitioned-joins-and-the-bucket-transform/) and [Hash, Sort-Merge, Broadcast: How Distributed Joins Work](/blog/2026-04-29-query-engine-optimization-09-distributed-joins/).
 
 ## Summary of Technical Value
 

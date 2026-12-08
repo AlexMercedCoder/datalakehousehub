@@ -36,7 +36,7 @@ Most lakehouses organize tables with a [medallion architecture](/knowledgebase/m
 
 AI agents and analytics assistants need governed, well-described, current data. A lakehouse gives them a single set of tables reachable from many engines, catalog metadata that describes those tables, and a semantic layer that defines metrics consistently. That is why the [agentic lakehouse](/knowledgebase/agentic-lakehouse/) builds on the same foundation, adding interfaces such as MCP so agents can discover and query data under the same access rules as people.
 
-To go deeper, read [Data Lakehouse 101](/blog/2024-8-data-lakehouses-101/), [The 2025 and 2026 Guide to the Data Lakehouse Ecosystem](/blog/2025-09-2026-guide-to-data-lakehouses/), and the [data lakehouse architecture](/knowledgebase/data-lakehouse-architecture/) entry.
+To go deeper, read [Data Lakehouse 101](https://iceberglakehouse.com/posts/2024-8-data-lakehouses-101/), [The 2025 and 2026 Guide to the Data Lakehouse Ecosystem](/blog/2025-09-2026-guide-to-data-lakehouses/), and the [data lakehouse architecture](/knowledgebase/data-lakehouse-architecture/) entry.
 
 ## Summary
 

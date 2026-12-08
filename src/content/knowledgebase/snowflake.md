@@ -43,7 +43,7 @@ Snowflake Open Catalog is Snowflake's managed service based on [Apache Polaris](
 
 A typical pattern: raw and Silver data land as Iceberg tables in your bucket, registered in Polaris or Glue. Snowflake serves BI workloads that need its features, while Spark handles heavy transformation and [Dremio](/knowledgebase/dremio-cloud/) or [Trino](/knowledgebase/trino/) serve other teams from the same files. The tradeoff to plan for is that Snowflake-managed native tables still get the fullest feature set, and Iceberg tables owned by an external catalog get more limited platform support.
 
-For production lessons and setup details, see [Snowflake Interoperable Lakehouse Lessons](/blog/snowflake-interoperable-lakehouse-production-lessons/), [Bidirectional Iceberg Writes with Horizon Catalog](/blog/snowflake-horizon-catalog-bidirectional-iceberg-writes/), and [Connect Snowflake to Dremio Cloud](/blog/2026-03-connect-snowflake-dremio/).
+For production lessons and setup details, see [Snowflake Interoperable Lakehouse Lessons](https://iceberglakehouse.com/posts/snowflake-interoperable-lakehouse-production-lessons/), [Bidirectional Iceberg Writes with Horizon Catalog](/blog/snowflake-horizon-catalog-bidirectional-iceberg-writes/), and [Connect Snowflake to Dremio Cloud](/blog/2026-03-connect-snowflake-dremio/).
 
 ## Summary
 

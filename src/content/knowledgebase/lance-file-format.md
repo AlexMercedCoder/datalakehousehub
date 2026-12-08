@@ -34,7 +34,7 @@ Other notable features:
 
 Lance and Iceberg are usually complements, not rivals. A common split keeps business and analytical tables in Iceberg, queried by SQL engines, and keeps embeddings and training samples in Lance, where random access and vector search matter. Catalog support is converging: in January 2026 the Apache Polaris project described an integration that manages Lance tables through Polaris's Generic Table API, so one catalog can govern both Iceberg and Lance tables.
 
-For a deeper treatment, see [Lance and Iceberg for Multimodal AI Data](/blog/2026-05-lance-iceberg-multimodal/), [The File Format Renaissance: Parquet, Lance, Vortex, Nimble, BtrBlocks](/blog/file-formats-renaissance/), and [Vector Search Directly Over Iceberg Tables](/blog/vector-search-over-iceberg-tables/).
+For a deeper treatment, see [Lance and Iceberg for Multimodal AI Data](/blog/2026-05-lance-iceberg-multimodal/), [The File Format Renaissance: Parquet, Lance, Vortex, Nimble, BtrBlocks](https://iceberglakehouse.com/posts/file-formats-renaissance/), and [Vector Search Directly Over Iceberg Tables](https://iceberglakehouse.com/posts/vector-search-over-iceberg-tables/).
 
 ## Frequently Asked Questions
 

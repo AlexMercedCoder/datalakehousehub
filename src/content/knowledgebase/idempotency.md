@@ -40,7 +40,7 @@ An idempotent task reads a fixed window instead of "yesterday" from the server c
 
 Every [Apache Iceberg](/knowledgebase/apache-iceberg/) commit creates a new [snapshot](/knowledgebase/iceberg-snapshot/), and a commit either lands fully or not at all. That gives you two extra safety nets. You can store a batch or run ID in snapshot summary properties and skip a commit whose ID already exists, and if a bad run does get through, you can roll the table back to the prior snapshot. The [write-audit-publish](/knowledgebase/write-audit-publish/) pattern adds a branch so data is validated before it becomes visible.
 
-For worked examples, read [Idempotent Pipelines: Build Once, Run Safely Forever](/blog/2026-02-de-best-practices-04-idempotent-pipelines/) and [Designing Idempotent Pipelines in the Agentic Lakehouse](/blog/idempotent-pipelines-agentic-lakehouse-double-write-anomalies/). The [idempotent pipelines](/knowledgebase/idempotent-pipelines/) glossary entry covers the pipeline design side.
+For worked examples, read [Idempotent Pipelines: Build Once, Run Safely Forever](/blog/2026-02-de-best-practices-04-idempotent-pipelines/) and [Designing Idempotent Pipelines in the Agentic Lakehouse](https://iceberglakehouse.com/posts/idempotent-pipelines-agentic-lakehouse-double-write-anomalies/). The [idempotent pipelines](/knowledgebase/idempotent-pipelines/) glossary entry covers the pipeline design side.
 
 ## Summary
 

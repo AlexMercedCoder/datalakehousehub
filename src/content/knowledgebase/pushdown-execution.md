@@ -32,7 +32,7 @@ Files cannot run SQL, so pushdown on a lakehouse means using metadata to avoid r
 | Joins | Some connectors push joins between tables in the same source | Run in the engine; bucketing can avoid shuffles |
 | Who does the work | Source database CPUs | Query engine CPUs, with metadata reducing what is read |
 
-[Data federation](/knowledgebase/data-federation/) depends on the left column; lakehouse performance depends on the right one, along with good partitioning, sorting, and file sizes. Dremio combines both: it pushes work into federated sources through its connectors and reads Iceberg tables with metadata pruning, and its Reflections can serve repeated queries without hitting the source at all. For guidance on when to federate and when to move data into Iceberg, read [Federation and the Lakehouse: Two Roads to Unified Data Access](/blog/federation-and-lakehouse/).
+[Data federation](/knowledgebase/data-federation/) depends on the left column; lakehouse performance depends on the right one, along with good partitioning, sorting, and file sizes. Dremio combines both: it pushes work into federated sources through its connectors and reads Iceberg tables with metadata pruning, and its Reflections can serve repeated queries without hitting the source at all. For guidance on when to federate and when to move data into Iceberg, read [Federation and the Lakehouse: Two Roads to Unified Data Access](https://iceberglakehouse.com/posts/federation-and-lakehouse/).
 
 ## Summary
 

@@ -35,7 +35,7 @@ A common source of confusion on the lakehouse: "catalog" means two different thi
 
 An Iceberg lakehouse needs a technical catalog for engines like Dremio, Spark, Trino, Flink, and DuckDB to read and write tables safely. Alation sits above that layer, cataloging what lives there alongside every other system in the company. The two are complementary rather than competing choices.
 
-For more context, see [Metadata Platforms in 2026: DataHub, OpenMetadata, Atlan, and Catalog Convergence](/blog/metadata-platforms-in-2026/), [Choosing the Right Iceberg Control Plane](/blog/2026-05-choosing-iceberg-control-plane/), and [Semantic Layer vs. Data Catalog](/blog/2026-02-semantic-layer-04-vs-data-catalog/). Related glossary entries: [DataHub](/knowledgebase/datahub/), [Collibra](/knowledgebase/collibra/), [Apache Polaris](/knowledgebase/apache-polaris/), and [Unity Catalog](/knowledgebase/unity-catalog/).
+For more context, see [Metadata Platforms in 2026: DataHub, OpenMetadata, Atlan, and Catalog Convergence](https://iceberglakehouse.com/posts/metadata-platforms-in-2026/), [Choosing the Right Iceberg Control Plane](/blog/2026-05-choosing-iceberg-control-plane/), and [Semantic Layer vs. Data Catalog](/blog/2026-02-semantic-layer-04-vs-data-catalog/). Related glossary entries: [DataHub](/knowledgebase/datahub/), [Collibra](/knowledgebase/collibra/), [Apache Polaris](/knowledgebase/apache-polaris/), and [Unity Catalog](/knowledgebase/unity-catalog/).
 
 ## Summary
 

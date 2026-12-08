@@ -40,7 +40,7 @@ The catalog is also reachable outside AWS's own engines. Glue exposes an Iceberg
 | Trino | Iceberg connector with `iceberg.catalog.type=glue` or REST |
 | PyIceberg | Glue catalog type or REST with SigV4 |
 
-Glue is a strong choice when most of your stack runs on AWS. If you need one catalog across several clouds, or want catalog features such as branching, compare it with [Apache Polaris](/knowledgebase/apache-polaris/), [Project Nessie](/knowledgebase/project-nessie/), and [Unity Catalog](/knowledgebase/unity-catalog/). For step-by-step setup with Dremio, see [Connect AWS Glue Data Catalog to Dremio Cloud](/blog/2026-03-connect-aws-glue-dremio/), and for how Glue compares with other vendor catalogs see [An Exploration of the Commercial Iceberg Catalog Ecosystem](/blog/2025-10-exploring-commerical-apache-iceberg-catalogs/).
+Glue is a strong choice when most of your stack runs on AWS. If you need one catalog across several clouds, or want catalog features such as branching, compare it with [Apache Polaris](/knowledgebase/apache-polaris/), [Project Nessie](/knowledgebase/project-nessie/), and [Unity Catalog](/knowledgebase/unity-catalog/). For step-by-step setup with Dremio, see [Connect AWS Glue Data Catalog to Dremio Cloud](/blog/2026-03-connect-aws-glue-dremio/), and for how Glue compares with other vendor catalogs see [An Exploration of the Commercial Iceberg Catalog Ecosystem](https://iceberglakehouse.com/posts/2025-10-exploring-commerical-apache-iceberg-catalogs/).
 
 ## Summary
 

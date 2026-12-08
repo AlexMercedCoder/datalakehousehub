@@ -48,7 +48,7 @@ Early S3 offered only eventual consistency for some operations: a listing right 
 * **Separation of compute and storage:** any engine with credentials can read the same files over the API, so Spark, Trino, Dremio, and others can share one copy of the data.
 * **Durability:** the major cloud services replicate objects across devices and facilities.
 
-For a closer comparison, see [Block vs. Object Storage: A Deep Dive](/blog/block-vs-object-storage-deep-dive/).
+For a closer comparison, see [Block vs. Object Storage: A Deep Dive](https://iceberglakehouse.com/posts/block-vs-object-storage-deep-dive/).
 
 ## Learn More
 To learn more about the [Data Lakehouse](/data-lakehouse/), read [The Lakehouse Built for Everyone](https://books.alexmerced.com/books/the-lakehouse-built-for-everyone/) by Alex Merced. You can find this and other books by Alex Merced at [books.alexmerced.com](https://books.alexmerced.com).

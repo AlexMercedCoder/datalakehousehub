@@ -39,7 +39,7 @@ Hightouch reads from query engines, not directly from files. Its source list inc
 | Freshness | Scheduled or triggered syncs | Often real-time event collection |
 | Who owns identity logic | Data team, in SQL | CDP vendor features |
 
-For related tools, see the [Reverse ETL](/knowledgebase/reverse-etl/), [Census](/knowledgebase/census/), and [Customer Data Platform](/knowledgebase/customer-data-platform-cdp/) glossary entries. To see how activation fits a wider move from dashboards to action, read [Building Closed-Loop Decision Agents](/blog/closed-loop-decision-agents-passive-bi-active-workflows/), and for how modeled metrics stay consistent across tools, read [What Is a Semantic Layer?](/blog/2026-02-semantic-layer-01-what-is-a-semantic-layer/).
+For related tools, see the [Reverse ETL](/knowledgebase/reverse-etl/), [Census](/knowledgebase/census/), and [Customer Data Platform](/knowledgebase/customer-data-platform-cdp/) glossary entries. To see how activation fits a wider move from dashboards to action, read [Building Closed-Loop Decision Agents](https://iceberglakehouse.com/posts/closed-loop-decision-agents-passive-bi-active-workflows/), and for how modeled metrics stay consistent across tools, read [What Is a Semantic Layer?](/blog/2026-02-semantic-layer-01-what-is-a-semantic-layer/).
 
 ## Summary of Technical Value
 

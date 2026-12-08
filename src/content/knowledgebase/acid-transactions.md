@@ -35,7 +35,7 @@ Once committed, a change survives failures. In a lakehouse, data files and metad
 | Concurrency | Optimistic, with conflict checks and retries | Optimistic, with conflict detection | Optimistic with a lock provider, plus non-blocking options in newer releases |
 | Isolation for readers | Snapshot isolation; serializable checks available for writes | Snapshot reads; serializable and write-serializable write levels | Snapshot isolation |
 
-Because Iceberg's atomic step lives in the catalog, the catalog you choose ([Apache Polaris](/knowledgebase/apache-polaris/), [Project Nessie](/knowledgebase/project-nessie/), [AWS Glue](/knowledgebase/aws-glue/), or another REST catalog) is part of your transaction guarantee. For the step-by-step commit path, read [Writing to an Apache Iceberg Table: How Commits and ACID Actually Work](/blog/2026-04-29-apache-iceberg-masterclass-06-writing-to-iceberg/) and [ACID Guarantees and Apache Iceberg](/blog/2024-8-acid-guarantees-and-apache-iceberg/).
+Because Iceberg's atomic step lives in the catalog, the catalog you choose ([Apache Polaris](/knowledgebase/apache-polaris/), [Project Nessie](/knowledgebase/project-nessie/), [AWS Glue](/knowledgebase/aws-glue/), or another REST catalog) is part of your transaction guarantee. For the step-by-step commit path, read [Writing to an Apache Iceberg Table: How Commits and ACID Actually Work](/blog/2026-04-29-apache-iceberg-masterclass-06-writing-to-iceberg/) and [ACID Guarantees and Apache Iceberg](https://iceberglakehouse.com/posts/2024-8-acid-guarantees-and-apache-iceberg/).
 
 ## Summary
 

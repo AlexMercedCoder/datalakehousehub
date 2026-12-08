@@ -36,7 +36,7 @@ Redpanda can track tables with its own object storage catalog or register them i
 
 The license difference matters for some teams: the Business Source License forbids offering Redpanda as a commercial streaming service to others and converts each code change to Apache 2.0 four years after it is merged. Teams that require an ASF-governed project tend to choose Kafka or [Apache Pulsar](/knowledgebase/apache-pulsar/).
 
-Broker-side Iceberg writes trade flexibility for simplicity. A Flink or Spark job can clean, join, and [merge](/knowledgebase/upserts-update-and-insert/) CDC data before committing, while Iceberg Topics mostly land raw events as a [bronze layer](/knowledgebase/bronze-layer/). Frequent small commits also mean you still need compaction and snapshot expiration. For the tradeoffs across every path, read [The State of Streaming to Apache Iceberg in July 2026](/blog/streaming-to-iceberg-july-2026/) and [Kafka Connect to Iceberg: How the Commit Actually Works](/blog/kafka-connect-iceberg-commits/).
+Broker-side Iceberg writes trade flexibility for simplicity. A Flink or Spark job can clean, join, and [merge](/knowledgebase/upserts-update-and-insert/) CDC data before committing, while Iceberg Topics mostly land raw events as a [bronze layer](/knowledgebase/bronze-layer/). Frequent small commits also mean you still need compaction and snapshot expiration. For the tradeoffs across every path, read [The State of Streaming to Apache Iceberg in July 2026](https://iceberglakehouse.com/posts/streaming-to-iceberg-july-2026/) and [Kafka Connect to Iceberg: How the Commit Actually Works](https://iceberglakehouse.com/posts/kafka-connect-iceberg-commits/).
 
 ## Frequently Asked Questions
 

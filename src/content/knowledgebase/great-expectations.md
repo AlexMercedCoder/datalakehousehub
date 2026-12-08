@@ -50,7 +50,7 @@ GX fits the audit step of [Write-Audit-Publish](/knowledgebase/write-audit-publi
 | Reporting | Data Docs HTML, Actions | CLI results, Soda Cloud (commercial) | dbt run results, docs site |
 | Hosted option | GX Cloud | Soda Cloud | dbt platform |
 
-Many lakehouse teams combine them: dbt tests for model-level rules, plus GX or [Soda](/knowledgebase/soda/) for ingestion checks and cross-source validation. A longer comparison, including anomaly detection tools, is in [Data Quality Tooling Compared](/blog/data-quality-tooling-compared/). See also [Data Quality Is a Pipeline Problem, Not a Dashboard Problem](/blog/2026-02-de-best-practices-03-data-quality-first/) and [Write-Audit-Publish with Apache Iceberg Branches](/blog/write-audit-publish-iceberg-branches/).
+Many lakehouse teams combine them: dbt tests for model-level rules, plus GX or [Soda](/knowledgebase/soda/) for ingestion checks and cross-source validation. A longer comparison, including anomaly detection tools, is in [Data Quality Tooling Compared](https://iceberglakehouse.com/posts/data-quality-tooling-compared/). See also [Data Quality Is a Pipeline Problem, Not a Dashboard Problem](/blog/2026-02-de-best-practices-03-data-quality-first/) and [Write-Audit-Publish with Apache Iceberg Branches](https://iceberglakehouse.com/posts/write-audit-publish-iceberg-branches/).
 
 ## Summary
 

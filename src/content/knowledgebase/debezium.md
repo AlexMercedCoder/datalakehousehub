@@ -38,7 +38,7 @@ A common lakehouse pipeline looks like this: Debezium captures changes into Kafk
 | Write cost | Cheap appends | More delete files; needs regular compaction |
 | Query cost | Readers must reconstruct latest state | Readers see current state directly |
 
-Many teams keep both: a raw change log for audit and replay, and a merged table for analytics. Upserts on Iceberg create delete files that must be compacted regularly to keep reads fast. For more, read [What Iceberg V3 Advances Mean for CDC Pipelines](/blog/2026-05-iceberg-cdc-pipelines/), [Kafka Connect to Iceberg: How the Commit Actually Works](/blog/kafka-connect-iceberg-commits/), and [The Lakehouse Ingestion Tool Landscape](/blog/lakehouse-ingestion-tools/).
+Many teams keep both: a raw change log for audit and replay, and a merged table for analytics. Upserts on Iceberg create delete files that must be compacted regularly to keep reads fast. For more, read [What Iceberg V3 Advances Mean for CDC Pipelines](/blog/2026-05-iceberg-cdc-pipelines/), [Kafka Connect to Iceberg: How the Commit Actually Works](https://iceberglakehouse.com/posts/kafka-connect-iceberg-commits/), and [The Lakehouse Ingestion Tool Landscape](https://iceberglakehouse.com/posts/lakehouse-ingestion-tools/).
 
 ## Summary of Technical Value
 

@@ -33,7 +33,7 @@ The picture has shifted. Snowflake made Apache Iceberg tables generally availabl
 | Cost model | Vendor storage plus compute credits or scan pricing | Object storage pricing plus whichever engines you run |
 | Switching engines | Requires export or migration | Point another engine at the same tables |
 
-Many organizations run both: a warehouse for workloads that rely on its features, and Iceberg tables as the shared layer that several engines use. For the cost side, read [Building an Honest TCO Model for Open Lakehouses and Proprietary Warehouses](/blog/lakehouse-vs-warehouse-tco/). For moving tables over, see [A Migration Playbook for Moving Legacy Warehouses onto Apache Iceberg](/blog/warehouse-to-iceberg-migration-playbook/).
+Many organizations run both: a warehouse for workloads that rely on its features, and Iceberg tables as the shared layer that several engines use. For the cost side, read [Building an Honest TCO Model for Open Lakehouses and Proprietary Warehouses](https://iceberglakehouse.com/posts/lakehouse-vs-warehouse-tco/). For moving tables over, see [A Migration Playbook for Moving Legacy Warehouses onto Apache Iceberg](https://iceberglakehouse.com/posts/warehouse-to-iceberg-migration-playbook/).
 
 ## Summary
 

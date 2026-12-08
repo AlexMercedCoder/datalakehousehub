@@ -46,7 +46,7 @@ Most teams use both. Federation fits exploration and small or fast-changing data
 | Data that must be current to the second | Good fit | Needs CDC to keep up |
 | Protecting production OLTP systems from analytical load | Risky | Good fit |
 
-A common pattern is to start with federated views for a new use case, then materialize the cross-source result into Iceberg (for example with `CREATE TABLE AS SELECT` or a scheduled `MERGE INTO`) once it proves its value, and point dashboards at that table. For a deeper decision guide, see [Federation and the Lakehouse: Two Roads to Unified Data Access](/blog/federation-and-lakehouse/), and for how federation underpins a semantic layer, see [Data Virtualization and the Semantic Layer](/blog/2026-02-semantic-layer-07-data-virtualization/). Related: [federated data access](/knowledgebase/federated-data-access/) and [zero-ETL](/knowledgebase/zero-etl/).
+A common pattern is to start with federated views for a new use case, then materialize the cross-source result into Iceberg (for example with `CREATE TABLE AS SELECT` or a scheduled `MERGE INTO`) once it proves its value, and point dashboards at that table. For a deeper decision guide, see [Federation and the Lakehouse: Two Roads to Unified Data Access](https://iceberglakehouse.com/posts/federation-and-lakehouse/), and for how federation underpins a semantic layer, see [Data Virtualization and the Semantic Layer](/blog/2026-02-semantic-layer-07-data-virtualization/). Related: [federated data access](/knowledgebase/federated-data-access/) and [zero-ETL](/knowledgebase/zero-etl/).
 
 ## Summary
 

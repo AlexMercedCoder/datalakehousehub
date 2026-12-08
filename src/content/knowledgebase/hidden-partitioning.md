@@ -44,7 +44,7 @@ Because partitions are tracked in metadata, the partition spec can change with a
 | Change partition scheme | Rewrite the table | `ALTER TABLE`; old files keep old spec | Rewrite the table, or use liquid clustering instead |
 | Bucketing | Separate bucketing feature | `bucket(N, col)` transform | Not a partition transform |
 
-The bucket transform also enables storage-partitioned joins in Spark, where two tables bucketed the same way can be joined without a shuffle. For more depth, read [Hidden Partitioning: How Iceberg Eliminates Accidental Full Table Scans](/blog/2026-04-29-apache-iceberg-masterclass-05-hidden-partitioning/), [Partition Evolution: Change Your Partitioning Without Rewriting Data](/blog/2026-04-29-apache-iceberg-masterclass-04-partition-evolution/), and [Storage-Partitioned Joins and the Bucket Transform](/blog/storage-partitioned-joins-and-the-bucket-transform/).
+The bucket transform also enables storage-partitioned joins in Spark, where two tables bucketed the same way can be joined without a shuffle. For more depth, read [Hidden Partitioning: How Iceberg Eliminates Accidental Full Table Scans](/blog/2026-04-29-apache-iceberg-masterclass-05-hidden-partitioning/), [Partition Evolution: Change Your Partitioning Without Rewriting Data](/blog/2026-04-29-apache-iceberg-masterclass-04-partition-evolution/), and [Storage-Partitioned Joins and the Bucket Transform](https://iceberglakehouse.com/posts/storage-partitioned-joins-and-the-bucket-transform/).
 
 ## Summary of Technical Value
 

@@ -49,7 +49,7 @@ A typical lakehouse DAG looks like this:
 4. Run data quality checks, and only publish if they pass (a [write-audit-publish](/knowledgebase/write-audit-publish/) pattern, often with Iceberg branches).
 5. Run table maintenance on a separate schedule: compaction with `rewrite_data_files`, snapshot cleanup with `expire_snapshots`, and orphan file removal.
 
-Since Airflow 2.4, DAGs can also be scheduled by data rather than time; Airflow 3 calls these Assets, so a downstream DAG can run when an upstream DAG updates a table. Alternatives such as [Dagster](/knowledgebase/dagster/) and [Prefect](/knowledgebase/prefect/) take a more asset-centric or Python-native approach. For a current comparison, see [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](/blog/orchestration-in-2026/), and for a worked multi-engine example, see [Orchestrating Airflow DAGs with GitHub Actions](/blog/2024-10-github-actions-dbt-airflow-data/).
+Since Airflow 2.4, DAGs can also be scheduled by data rather than time; Airflow 3 calls these Assets, so a downstream DAG can run when an upstream DAG updates a table. Alternatives such as [Dagster](/knowledgebase/dagster/) and [Prefect](/knowledgebase/prefect/) take a more asset-centric or Python-native approach. For a current comparison, see [Orchestration in 2026: Airflow 3 vs Dagster vs Prefect vs Event-Driven](https://iceberglakehouse.com/posts/orchestration-in-2026/), and for a worked multi-engine example, see [Orchestrating Airflow DAGs with GitHub Actions](https://iceberglakehouse.com/posts/2024-10-github-actions-dbt-airflow-data/).
 
 ## Summary
 

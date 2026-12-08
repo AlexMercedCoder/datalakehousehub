@@ -40,7 +40,7 @@ GEO is mostly a publishing concern, but it connects to data platforms in two way
 
 * [Answer engine optimization](/knowledgebase/answer-engine-optimization/)
 * [Large language models](/knowledgebase/large-language-models/)
-* [RAG Isn't a Modeling Problem. It's a Data Engineering Problem.](/blog/2026-01-rag-isnt-the-problem/)
+* [RAG Isn't a Modeling Problem. It's a Data Engineering Problem.](https://iceberglakehouse.com/posts/2026-01-rag-isnt-the-problem/)
 
 ## Learn More
 

@@ -33,7 +33,7 @@ The Trino Iceberg connector supports Hive Metastore, AWS Glue, JDBC, REST, Nessi
 | Federation | Broad connector library | Through JDBC data sources | Broad connector library |
 | Typical role | Ad hoc and BI queries across sources | Building Bronze, Silver, and Gold tables | BI serving and self-service analytics |
 
-Many lakehouses run more than one of these against the same Iceberg tables through a shared catalog. For a closer look at engine choice, see [Using Apache Iceberg with Python and MPP Query Engines](/blog/2026-04-29-apache-iceberg-masterclass-12-python-and-mpp/), [Query Routing Across Lakehouse Engines](/blog/query-routing-lakehouse-engines/), and [What Happens When Two Engines Write the Same Iceberg Table](/blog/two-engines-one-iceberg-table/).
+Many lakehouses run more than one of these against the same Iceberg tables through a shared catalog. For a closer look at engine choice, see [Using Apache Iceberg with Python and MPP Query Engines](/blog/2026-04-29-apache-iceberg-masterclass-12-python-and-mpp/), [Query Routing Across Lakehouse Engines](https://iceberglakehouse.com/posts/query-routing-lakehouse-engines/), and [What Happens When Two Engines Write the Same Iceberg Table](https://iceberglakehouse.com/posts/two-engines-one-iceberg-table/).
 
 ## Summary
 

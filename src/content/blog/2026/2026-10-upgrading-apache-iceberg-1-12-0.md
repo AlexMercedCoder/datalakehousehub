@@ -55,7 +55,7 @@ Third, shredded writes are no longer limited to Spark. Flink can write shredded 
 
 A batch of fixes rounds out the Variant work. String bounds on shredded columns now follow UTF-8 byte order, and binary upper bounds truncate upward so pruning stays correct. Large decimals above precision 18 shred correctly. ORC filter pushdown on tables with a Variant column works again. If you already run Variant on 1.11.0, these fixes are a reason to upgrade on their own, since bounds errors cause readers to skip files they need.
 
-For a primer on how shredding works at the file level, see [Variant Shredding Explained](https://datalakehousehub.com/blog/variant-shredding-explained/).
+For a primer on how shredding works at the file level, see [Variant Shredding Explained](https://iceberglakehouse.com/posts/variant-shredding-explained/).
 
 ### Geospatial read and write support
 

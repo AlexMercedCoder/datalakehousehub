@@ -27,7 +27,7 @@ Avro plays two roles in an [Apache Iceberg](/knowledgebase/apache-iceberg/) lake
 1. **Iceberg metadata.** In the current Iceberg spec, [manifest lists](/knowledgebase/iceberg-manifest-list/) and [manifest files](/knowledgebase/iceberg-manifest-file/) are Avro files. Each manifest entry records a data file's path, partition values, and per-column statistics that engines like Dremio, Trino, and Spark read during scan planning.
 2. **Ingestion.** Events often arrive from Kafka as Avro, are decoded by Flink, Spark, or Kafka Connect, and are written into Iceberg tables as Parquet. Iceberg can also store data files in Avro, though Parquet is the usual choice for analytics.
 
-The metadata role is changing. As tables grow wider, reading whole Avro records to get a few column statistics wastes I/O, and the Iceberg community has been discussing columnar (Parquet) manifests for the v4 spec. [Parquet-Only Manifests in Iceberg v4](/blog/parquet-manifests-iceberg-v4/) explains that debate, and [Understanding the Apache Iceberg Manifest](/blog/2024-8-understanding-apache-iceberg-manifest/) walks through what manifests contain today.
+The metadata role is changing. As tables grow wider, reading whole Avro records to get a few column statistics wastes I/O, and the Iceberg community has been discussing columnar (Parquet) manifests for the v4 spec. [Parquet-Only Manifests in Iceberg v4](https://iceberglakehouse.com/posts/parquet-manifests-iceberg-v4/) explains that debate, and [Understanding the Apache Iceberg Manifest](https://iceberglakehouse.com/posts/2024-8-understanding-apache-iceberg-manifest/) walks through what manifests contain today.
 
 ## Avro vs Parquet vs ORC
 

@@ -35,7 +35,7 @@ Engines such as Dremio, Trino, Apache Spark, Apache Flink, and DuckDB all push f
 * **Keep filters sargable.** Wrapping a column in a function, such as `CAST(order_ts AS VARCHAR) LIKE '2026%'`, can stop an engine from using statistics. Compare the raw column to a literal instead.
 * **Check the plan.** `EXPLAIN` output and query profiles show whether filters reached the scan and how many files were skipped.
 
-For more detail, see [Parquet Page Indexes and the Last Mile of Pruning in Apache Iceberg](/blog/parquet-page-index-pruning-iceberg/), [The Catalog Can Now Plan Your Iceberg Query: Inside REST Scan Planning](/blog/inside-iceberg-rest-scan-planning/), and [Inside the Query Optimizer: How Engines Pick a Plan](/blog/2026-04-29-query-engine-optimization-05-query-optimizer/).
+For more detail, see [Parquet Page Indexes and the Last Mile of Pruning in Apache Iceberg](https://iceberglakehouse.com/posts/parquet-page-index-pruning-iceberg/), [The Catalog Can Now Plan Your Iceberg Query: Inside REST Scan Planning](https://iceberglakehouse.com/posts/inside-iceberg-rest-scan-planning/), and [Inside the Query Optimizer: How Engines Pick a Plan](/blog/2026-04-29-query-engine-optimization-05-query-optimizer/).
 
 ## Frequently Asked Questions
 

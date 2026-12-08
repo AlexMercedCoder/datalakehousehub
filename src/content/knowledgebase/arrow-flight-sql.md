@@ -37,7 +37,7 @@ ADBC (Arrow Database Connectivity) and Flight SQL complement each other: ADBC is
 
 In a [data lakehouse](/knowledgebase/data-lakehouse/), the common use is pulling large query results from an engine into Python or other analytics tools. Dremio exposes an Arrow Flight endpoint, so a notebook can run SQL over [Apache Iceberg](/knowledgebase/apache-iceberg/) tables and receive results directly as Arrow tables for pandas, Polars, or DuckDB. Other databases and engines also offer Flight SQL servers; check each engine's docs for current support.
 
-For more depth, read [Arrow Flight SQL and ADBC: Why the Database Driver Is the Slowest Part of Your Query](/blog/arrow-flight-sql-adbc-connectivity/) and [High-Performance Columnar Transfers: Combining Apache Arrow Flight and Iceberg REST Catalogs](/blog/arrow-flight-iceberg-rest-catalog-columnar-transfers/).
+For more depth, read [Arrow Flight SQL and ADBC: Why the Database Driver Is the Slowest Part of Your Query](https://iceberglakehouse.com/posts/arrow-flight-sql-adbc-connectivity/) and [High-Performance Columnar Transfers: Combining Apache Arrow Flight and Iceberg REST Catalogs](https://iceberglakehouse.com/posts/arrow-flight-iceberg-rest-catalog-columnar-transfers/).
 
 ## Summary of Technical Value
 

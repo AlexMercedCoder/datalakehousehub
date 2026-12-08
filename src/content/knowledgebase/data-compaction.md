@@ -40,7 +40,7 @@ Compaction is one part of a maintenance routine. Expiring old snapshots and remo
 
 Compaction matters most at the Bronze and Silver layers of a [medallion architecture](/knowledgebase/medallion-architecture/), where streaming and CDC writes create files fastest. Teams usually schedule it per partition, compacting recent partitions after they stop receiving writes. Running compaction concurrently with streaming writes can cause commit conflicts under Iceberg's [optimistic concurrency](/knowledgebase/optimistic-concurrency-control/), so limiting compaction to partitions that are no longer active helps. Choosing a sort or Z-order strategy is a query-performance decision as much as a maintenance one, and pairs with [partitioning](/knowledgebase/partitioning/) and [Z-ordering](/knowledgebase/z-ordering/).
 
-The Hub covers this in depth in [The Basics of Compaction: Bin Packing Your Data for Efficiency](/blog/iceberg-optimization-compaction-basics/), [Optimizing Compaction for Streaming Workloads in Apache Iceberg](/blog/iceberg-streaming-compaction/), and [Automating Table Maintenance Before Small Files Accumulate](/blog/2026-05-automating-table-maintenance/).
+The Hub covers this in depth in [The Basics of Compaction: Bin Packing Your Data for Efficiency](https://iceberglakehouse.com/posts/iceberg-optimization-compaction-basics/), [Optimizing Compaction for Streaming Workloads in Apache Iceberg](https://iceberglakehouse.com/posts/iceberg-streaming-compaction/), and [Automating Table Maintenance Before Small Files Accumulate](/blog/2026-05-automating-table-maintenance/).
 
 ## Summary
 

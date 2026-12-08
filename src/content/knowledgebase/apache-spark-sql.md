@@ -23,7 +23,7 @@ Since Spark 3.2, Adaptive Query Execution (AQE) is on by default. It re-optimize
 
 ## Project Tungsten
 
-Tungsten is Spark's work on memory and CPU efficiency. It stores rows in a compact binary format (`UnsafeRow`) instead of one Java object per value, can manage memory off the garbage-collected heap for shuffle and sort buffers, and uses whole-stage code generation to fuse a chain of operators into one generated function. These changes reduce object overhead and garbage collection pressure. They do not remove the JVM: Spark still runs on it, and wide scans can still spend real time in garbage collection, which is the problem native accelerators like DataFusion Comet target. See [DataFusion Comet 1.0 and Spark on Iceberg](/blog/datafusion-comet-1-spark-iceberg/).
+Tungsten is Spark's work on memory and CPU efficiency. It stores rows in a compact binary format (`UnsafeRow`) instead of one Java object per value, can manage memory off the garbage-collected heap for shuffle and sort buffers, and uses whole-stage code generation to fuse a chain of operators into one generated function. These changes reduce object overhead and garbage collection pressure. They do not remove the JVM: Spark still runs on it, and wide scans can still spend real time in garbage collection, which is the problem native accelerators like DataFusion Comet target. See [DataFusion Comet 1.0 and Spark on Iceberg](https://iceberglakehouse.com/posts/datafusion-comet-1-spark-iceberg/).
 
 ## Spark SQL with Apache Iceberg
 
@@ -40,7 +40,7 @@ CALL lake.system.rewrite_data_files(table => 'sales.orders');
 CALL lake.system.expire_snapshots(table => 'sales.orders', older_than => TIMESTAMP '2026-09-01 00:00:00');
 ```
 
-Spark SQL also reads Iceberg metadata tables (`orders.snapshots`, `orders.files`) and supports [time travel](/knowledgebase/time-travel/) with `VERSION AS OF` and `TIMESTAMP AS OF`. For a hands-on setup with an open catalog, see [Intro to Apache Iceberg with Apache Polaris and Apache Spark](/blog/2025-10-intro-to-apache-iceberg-with-apache-polaris-and-apache-spark/).
+Spark SQL also reads Iceberg metadata tables (`orders.snapshots`, `orders.files`) and supports [time travel](/knowledgebase/time-travel/) with `VERSION AS OF` and `TIMESTAMP AS OF`. For a hands-on setup with an open catalog, see [Intro to Apache Iceberg with Apache Polaris and Apache Spark](https://iceberglakehouse.com/posts/2025-10-intro-to-apache-iceberg-with-apache-polaris-and-apache-spark/).
 
 ## Spark SQL vs Other Iceberg Engines
 

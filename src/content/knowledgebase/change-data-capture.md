@@ -15,7 +15,7 @@ There are two main ways to implement CDC.
 ### 1. Query-Based CDC
 Query-based CDC is the simplest to implement. A job polls the database on a schedule (e.g., every 5 minutes) and selects rows whose `last_modified` timestamp or version column changed since the last run.
 
-Its main limitation is deletes. A row that is physically deleted no longer exists to be selected, so the downstream copy keeps it unless the application uses soft deletes or a separate audit table. It also misses intermediate changes between polls, and frequent polling queries add load to the source. For sources where log access is not possible, see [Change Data Capture (CDC) when there is no CDC](/blog/2024-10-cdc-when-there-is-no-cdc/).
+Its main limitation is deletes. A row that is physically deleted no longer exists to be selected, so the downstream copy keeps it unless the application uses soft deletes or a separate audit table. It also misses intermediate changes between polls, and frequent polling queries add load to the source. For sources where log access is not possible, see [Change Data Capture (CDC) when there is no CDC](https://iceberglakehouse.com/posts/2024-10-cdc-when-there-is-no-cdc/).
 
 ### 2. Log-Based CDC
 Log-based CDC, implemented by open-source tools such as [Debezium](/knowledgebase/debezium/) and Flink CDC, does not query the tables. It reads the database's transaction log: the write-ahead log (WAL) in PostgreSQL, the binary log in MySQL, the redo log in Oracle. Databases write every committed change to that log for recovery and replication.
@@ -41,7 +41,7 @@ Publishing changes to Kafka decouples the source from consumers. The operational
 | Raw change log table, then periodic `MERGE INTO` | Land every event in a bronze table, merge into a current-state table in batches | Simple to reason about; keeps full change history |
 | Managed ingestion tools (Fivetran, Airbyte, others) | Vendor-managed CDC into Iceberg destinations | Less to operate; usage-based pricing |
 
-Iceberg's newer spec versions change the trade-offs: v3 adds deletion vectors, which make row-level deletes cheaper to read, and row lineage, which helps downstream jobs consume only changed rows. For details, read [The Lakehouse Ingestion Tool Landscape: Fivetran, Airbyte, dlt, and CDC vs Batch](/blog/lakehouse-ingestion-tools/) and [CDC Without Complexity Using Iceberg v3 Row Lineage](/blog/iceberg-v3-row-lineage-cdc/).
+Iceberg's newer spec versions change the trade-offs: v3 adds deletion vectors, which make row-level deletes cheaper to read, and row lineage, which helps downstream jobs consume only changed rows. For details, read [The Lakehouse Ingestion Tool Landscape: Fivetran, Airbyte, dlt, and CDC vs Batch](https://iceberglakehouse.com/posts/lakehouse-ingestion-tools/) and [CDC Without Complexity Using Iceberg v3 Row Lineage](/blog/iceberg-v3-row-lineage-cdc/).
 
 ## Summary of Technical Value
 

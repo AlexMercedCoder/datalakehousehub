@@ -41,7 +41,7 @@ A single-node RDBMS usually scales vertically first: more CPU, memory, and faste
 | Who queries it | The application that owns it | Many engines: Dremio, Spark, Trino, Flink, DuckDB |
 | History | Current state, plus logs and backups | Snapshots with time travel |
 
-The common pattern is to keep the RDBMS as the system of record and copy its changes into Iceberg with [change data capture](/knowledgebase/change-data-capture/), often through Debezium and Kafka. The data lands in Bronze tables and is cleaned into Silver and Gold layers for BI and AI workloads. For when Postgres alone is enough and how extensions such as pg_lake and pg_duckdb reach Iceberg, read [Postgres Meets the Lakehouse](/blog/postgres-meets-the-lakehouse/). For CDC design on newer Iceberg versions, see [What Iceberg V3 Advances Mean for CDC Pipelines](/blog/2026-05-iceberg-cdc-pipelines/).
+The common pattern is to keep the RDBMS as the system of record and copy its changes into Iceberg with [change data capture](/knowledgebase/change-data-capture/), often through Debezium and Kafka. The data lands in Bronze tables and is cleaned into Silver and Gold layers for BI and AI workloads. For when Postgres alone is enough and how extensions such as pg_lake and pg_duckdb reach Iceberg, read [Postgres Meets the Lakehouse](https://iceberglakehouse.com/posts/postgres-meets-the-lakehouse/). For CDC design on newer Iceberg versions, see [What Iceberg V3 Advances Mean for CDC Pipelines](/blog/2026-05-iceberg-cdc-pipelines/).
 
 ## Summary
 

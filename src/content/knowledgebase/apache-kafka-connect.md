@@ -37,7 +37,7 @@ Because an Iceberg commit must be atomic, workers do not commit on their own. Ea
 | Commit cadence | Coordinator interval, default 5 minutes | Checkpoint interval | Micro-batch trigger |
 | Good fit | Landing topics as Bronze tables | Real-time Silver tables with heavy logic | Teams already running Spark |
 
-Frequent commits create many small files, so plan for regular compaction on tables fed by any streaming path. For the commit internals and the tradeoffs between approaches, see [Kafka Connect to Iceberg: How the Commit Actually Works](/blog/kafka-connect-iceberg-commits/), [The State of Streaming to Apache Iceberg in July 2026](/blog/streaming-to-iceberg-july-2026/), and [Optimizing Compaction for Streaming Workloads in Apache Iceberg](/blog/iceberg-streaming-compaction/).
+Frequent commits create many small files, so plan for regular compaction on tables fed by any streaming path. For the commit internals and the tradeoffs between approaches, see [Kafka Connect to Iceberg: How the Commit Actually Works](https://iceberglakehouse.com/posts/kafka-connect-iceberg-commits/), [The State of Streaming to Apache Iceberg in July 2026](https://iceberglakehouse.com/posts/streaming-to-iceberg-july-2026/), and [Optimizing Compaction for Streaming Workloads in Apache Iceberg](https://iceberglakehouse.com/posts/iceberg-streaming-compaction/).
 
 ## Summary
 

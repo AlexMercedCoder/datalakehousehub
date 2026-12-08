@@ -30,7 +30,7 @@ Zero-shot models are useful for data tasks that have no labeled training set yet
 * **Enriching unstructured data.** Extracting sentiment, topics, or entities from text columns in Iceberg tables and writing results back as new columns.
 * **Text-to-SQL.** An agent asked a question it has never seen must write a correct query zero-shot. Accuracy depends heavily on context: table and column descriptions in the catalog, a [semantic layer](/knowledgebase/semantic-layer/) with defined metrics, and sample values. Without that context, the model guesses at joins and metric definitions.
 
-The last point is why lakehouse metadata matters for AI. A model's general knowledge does not include your schema or your definition of "active customer," so zero-shot quality on enterprise data tracks the quality of the metadata it can read. The Hub's [Schema Pruning and Few-Shot SQL Selection for Data Agents](/blog/schema-pruning-few-shot-sql-data-agents/) covers when to move from zero-shot to few-shot prompting, and [Context Engineering for Data Agents](/blog/context-engineering-for-data-agents/) covers supplying the right metadata.
+The last point is why lakehouse metadata matters for AI. A model's general knowledge does not include your schema or your definition of "active customer," so zero-shot quality on enterprise data tracks the quality of the metadata it can read. The Hub's [Schema Pruning and Few-Shot SQL Selection for Data Agents](/blog/schema-pruning-few-shot-sql-data-agents/) covers when to move from zero-shot to few-shot prompting, and [Context Engineering for Data Agents](https://iceberglakehouse.com/posts/context-engineering-for-data-agents/) covers supplying the right metadata.
 
 ## Summary
 

@@ -32,7 +32,7 @@ Analytics agents that answer questions over lakehouse data make many model calls
 
 The routing logs themselves are useful data. Writing each decision, its token cost, and its outcome to an [Apache Iceberg](/knowledgebase/apache-iceberg/) table lets teams query routing performance with Dremio, Trino, Spark, or DuckDB, compare models over time, and feed the results back into the router. Pairing routing with [semantic caching](/knowledgebase/semantic-caching/) reduces cost further, since repeated questions never reach a model at all.
 
-The Hub covers the cost side in [Budgeting for Agentic Analytics When Every Question Costs Something Different](/blog/agentic-analytics-tco-token-budgets/) and the governance side in [Governing What Agents Cost You](/blog/agent-cost-governance/).
+The Hub covers the cost side in [Budgeting for Agentic Analytics When Every Question Costs Something Different](https://iceberglakehouse.com/posts/agentic-analytics-tco-token-budgets/) and the governance side in [Governing What Agents Cost You](https://iceberglakehouse.com/posts/agent-cost-governance/).
 
 ## Summary
 

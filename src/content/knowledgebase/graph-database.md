@@ -36,7 +36,7 @@ Graph structure often already exists in lakehouse tables: a `users` table and a 
 | Writes | Transactional graph updates | Writes go to tables through normal pipelines |
 | Example | Neo4j, Neptune, TigerGraph | PuppyGraph maps Iceberg tables to nodes and edges and accepts openCypher and Gremlin |
 
-A dedicated graph database fits applications that update and traverse the graph constantly. Querying Iceberg as a graph fits analysts and AI agents who need relationship questions answered over data that already lives in the lakehouse, without another copy to govern. For how graphs show up in AI systems more broadly, read [Graphs in AI Engineering](/blog/graphs-in-ai-engineering/).
+A dedicated graph database fits applications that update and traverse the graph constantly. Querying Iceberg as a graph fits analysts and AI agents who need relationship questions answered over data that already lives in the lakehouse, without another copy to govern. For how graphs show up in AI systems more broadly, read [Graphs in AI Engineering](https://iceberglakehouse.com/posts/graphs-in-ai-engineering/).
 
 ## Summary
 

@@ -35,7 +35,7 @@ The usual answer is to copy service data into a shared analytical store. A [data
 | Domain events | Services publish events to Kafka as part of their normal design, often with a [schema registry](/knowledgebase/schema-registry/) | Clean contracts; analytics depends on what services choose to emit |
 | Batch extracts | Scheduled exports or API pulls | Simple; higher latency and more load on sources |
 
-From Kafka, the Iceberg Kafka Connect sink or a Flink job writes the changes into Bronze Iceberg tables, and Silver and Gold tables join data across services. For how those commits work, read [Kafka Connect to Iceberg: How the Commit Actually Works](/blog/kafka-connect-iceberg-commits/). For CDC table design, see [What Iceberg V3 Advances Mean for CDC Pipelines](/blog/2026-05-iceberg-cdc-pipelines/).
+From Kafka, the Iceberg Kafka Connect sink or a Flink job writes the changes into Bronze Iceberg tables, and Silver and Gold tables join data across services. For how those commits work, read [Kafka Connect to Iceberg: How the Commit Actually Works](https://iceberglakehouse.com/posts/kafka-connect-iceberg-commits/). For CDC table design, see [What Iceberg V3 Advances Mean for CDC Pipelines](/blog/2026-05-iceberg-cdc-pipelines/).
 
 ## Summary
 

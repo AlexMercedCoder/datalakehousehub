@@ -41,7 +41,7 @@ Event-sourced systems and lakehouses fit together naturally. The event log, ofte
 
 Iceberg itself follows a related idea at the table level. Every commit produces a new [snapshot](/knowledgebase/iceberg-snapshot/), and engines such as Dremio, Spark, and Trino can query a table as of an earlier snapshot through [time travel](/knowledgebase/time-travel/). The difference is that Iceberg records table versions, not business events, so it complements an event log rather than replacing one.
 
-The Hub post on [data modeling for events and entities](/blog/2024-10-data-modeling-events-entities/) covers how to model event tables alongside entity tables for analytics.
+The Hub post on [data modeling for events and entities](https://iceberglakehouse.com/posts/2024-10-data-modeling-events-entities/) covers how to model event tables alongside entity tables for analytics.
 
 ## Summary
 
